@@ -1,0 +1,81 @@
+{
+  "resourceType" : "Patient",
+  "id" : "Core-Example-Patient",
+  "meta" : {
+    "profile" : ["https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/core-greek-patient",
+    "http://hl7.eu/fhir/base-r5/StructureDefinition/patient-eu-core"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Patient Core-Example-Patient</b></p><a name=\"Core-Example-Patient\"> </a><a name=\"hcCore-Example-Patient\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profiles: <a href=\"StructureDefinition-core-greek-patient.html\">Patient: Greek core requirements</a>, <a href=\"http://hl7.eu/fhir/base-r5/0.1.0/StructureDefinition-patient-eu-core.html\">Patient (EU core)</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Γεώργιος Παπαδόπουλος  Male, DoB: 1961-02-28 ( Social Security number: 01018022432\u00a0(use:\u00a0official,\u00a0))</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Known multipleBirth status of Patient\">Multiple Birth:</td><td colspan=\"3\">1</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Alternate names (see the one above)\">Alt. Name:</td><td colspan=\"3\">Geórgios Papadópoulos </td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Language spoken\">Language:</td><td colspan=\"3\"><span title=\"Codes:{urn:ietf:bcp:47 el-GR}\">Greek (Greece)</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The registered place of birth of the patient. A sytem may use the address.text if they don't store the birthPlace address in discrete elements.\"><a href=\"http://hl7.org/fhir/extensions/5.2.0/StructureDefinition-patient-birthPlace.html\">Patient Birth Place</a></td><td colspan=\"3\">Αθήνα 105 51 </td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+    "valueAddress" : {
+      "city" : "Αθήνα",
+      "postalCode" : "105 51"
+    }
+  }],
+  "identifier" : [{
+    "use" : "official",
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "SS",
+        "display" : "Social Security number"
+      }]
+    },
+    "system" : "urn:oid:2.16.840.1.113883.2.25.3.4.1.1.2",
+    "value" : "01018022432"
+  }],
+  "name" : [{
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/iso21090-EN-representation",
+      "valueCode" : "ABC"
+    }],
+    "family" : "Παπαδόπουλος",
+    "_family" : {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/humanname-fathers-family",
+        "valueString" : "Ὀρφεύς"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/humanname-mothers-family",
+        "valueString" : "Εὐρυδίκη"
+      }]
+    },
+    "given" : ["Γεώργιος"]
+  },
+  {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/iso21090-EN-representation",
+      "valueCode" : "ABC"
+    }],
+    "family" : "Papadópoulos",
+    "given" : ["Geórgios"]
+  }],
+  "gender" : "male",
+  "birthDate" : "1961-02-28",
+  "_birthDate" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/patient-birthTime",
+      "valueDateTime" : "1961-02-28T16:12:00+02:00"
+    }]
+  },
+  "multipleBirthInteger" : 1,
+  "_multipleBirthInteger" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/patient-multipleBirthTotal",
+      "valuePositiveInt" : 2
+    }]
+  },
+  "communication" : [{
+    "language" : {
+      "coding" : [{
+        "system" : "urn:ietf:bcp:47",
+        "code" : "el-GR"
+      }],
+      "text" : "Greek (Greece)"
+    }
+  }]
+}

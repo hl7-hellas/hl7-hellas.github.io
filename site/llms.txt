@@ -1,0 +1,29 @@
+# hl7.fhir.gr.base-and-core-r5#0.0.1-draft: GR FHIR Base and Core Implementation Guide
+
+## Pages
+
+* [Home](index.md)
+* [Artifacts Summary](artifacts.md)
+* [Background](background.md)
+* [Capability statements](capability-statements.md)
+* [Change log](changes.md)
+* [Downloads](downloads.md)
+* [Glossary](glossary.md)
+* [Support](support.md)
+* [Use cases](use-cases.md)
+
+## Resources
+
+### Resource Profiles
+
+* [Patient: Greek base recommendations](StructureDefinition-base-greek-patient.md)
+* [Patient: Greek core requirements](StructureDefinition-core-greek-patient.md)
+
+### ImplementationGuides
+
+* [GR FHIR Base and Core Implementation Guide](index.md)
+
+### Examples
+
+* [Base-Example-Patient (Patient)](Patient-Base-Example-Patient.md)
+* [Core-Example-Patient (Patient)](Patient-Core-Example-Patient.md)

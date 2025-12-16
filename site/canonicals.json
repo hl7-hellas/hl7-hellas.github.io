@@ -1,0 +1,23 @@
+[
+  {
+    "id" : "hl7.fhir.gr.base-and-core-r5",
+    "type" : "ImplementationGuide",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5",
+    "version" : "0.0.1-draft",
+    "name" : "HL7_FHIR_GR_BASE_AND_CORE"
+  },
+  {
+    "id" : "base-greek-patient",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/base-greek-patient",
+    "version" : "0.0.1-draft",
+    "name" : "Base_Greek_Patient"
+  },
+  {
+    "id" : "core-greek-patient",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/core-greek-patient",
+    "version" : "0.0.1-draft",
+    "name" : "Core_Greek_Patient"
+  }
+]
