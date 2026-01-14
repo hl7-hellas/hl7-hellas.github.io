@@ -1,5 +1,12 @@
 [
   {
+    "id" : "cs-practitioner-specialty",
+    "type" : "CodeSystem",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty",
+    "version" : "0.0.1-draft",
+    "name" : "Practitioner_Specialty"
+  },
+  {
     "id" : "hl7.fhir.gr.base-and-core-r5",
     "type" : "ImplementationGuide",
     "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5",
@@ -7,17 +14,94 @@
     "name" : "HL7_FHIR_GR_BASE_AND_CORE"
   },
   {
-    "id" : "base-greek-patient",
+    "id" : "GreekAddress",
     "type" : "StructureDefinition",
-    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/base-greek-patient",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekAddress",
     "version" : "0.0.1-draft",
-    "name" : "Base_Greek_Patient"
+    "name" : "GreekAddress"
   },
   {
-    "id" : "core-greek-patient",
+    "id" : "GreekContact",
     "type" : "StructureDefinition",
-    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/core-greek-patient",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekContact",
     "version" : "0.0.1-draft",
-    "name" : "Core_Greek_Patient"
+    "name" : "GreekContact"
+  },
+  {
+    "id" : "GreekIdentifier",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekIdentifier",
+    "version" : "0.0.1-draft",
+    "name" : "GreekIdentifier"
+  },
+  {
+    "id" : "GreekName",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekName",
+    "version" : "0.0.1-draft",
+    "name" : "GreekName"
+  },
+  {
+    "id" : "GreekPatient",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekPatient",
+    "version" : "0.0.1-draft",
+    "name" : "GreekPatient"
+  },
+  {
+    "id" : "GreekProfessional",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekProfessional",
+    "version" : "0.0.1-draft",
+    "name" : "GreekProfessional"
+  },
+  {
+    "id" : "GreekProvider",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekProvider",
+    "version" : "0.0.1-draft",
+    "name" : "GreekProvider"
+  },
+  {
+    "id" : "GreekService",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekService",
+    "version" : "0.0.1-draft",
+    "name" : "GreekService"
+  },
+  {
+    "id" : "greek-patient",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient",
+    "version" : "0.0.1-draft",
+    "name" : "Greek_Patient"
+  },
+  {
+    "id" : "greek-practitioner",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-practitioner",
+    "version" : "0.0.1-draft",
+    "name" : "Greek_Practitioner"
+  },
+  {
+    "id" : "patient-base",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base",
+    "version" : "0.0.1-draft",
+    "name" : "Patient_Base"
+  },
+  {
+    "id" : "practitioner-base",
+    "type" : "StructureDefinition",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/practitioner-base",
+    "version" : "0.0.1-draft",
+    "name" : "Practitioner_Base"
+  },
+  {
+    "id" : "vs-practitioner-specialty",
+    "type" : "ValueSet",
+    "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty",
+    "version" : "0.0.1-draft",
+    "name" : "Practitioner_Specialties"
   }
 ]

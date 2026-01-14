@@ -87,7 +87,7 @@
        fhir:l <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
      ] ;
      fhir:packageId [ fhir:v "hl7.terminology.r5" ] ;
-     fhir:version [ fhir:v "7.0.0" ]
+     fhir:version [ fhir:v "7.0.1" ]
   ] [
      fhir:id [ fhir:v "hl7ext" ] ;
      fhir:extension ( [
@@ -123,17 +123,21 @@
        ] ;
        fhir:value [
          a fhir:Code ;
-         fhir:v "hl7.fhir.uv.tools.r5#0.8.0"
+         fhir:v "hl7.fhir.uv.tools.r5#0.9.0"
        ]
      ] ) ;
      fhir:grouping ( [
        fhir:id [ fhir:v "GrBase" ] ;
        fhir:name [ fhir:v "HL7 Hellas base profiles" ] ;
-       fhir:description [ fhir:v "Base profiles for the Greece" ]
+       fhir:description [ fhir:v "Base profiles for Greece" ]
      ] [
        fhir:id [ fhir:v "GrCore" ] ;
-       fhir:name [ fhir:v "HL7 Hellas case profiles" ] ;
-       fhir:description [ fhir:v "Core profiles for the Greece" ]
+       fhir:name [ fhir:v "HL7 Hellas core profiles" ] ;
+       fhir:description [ fhir:v "Core profiles for Greece" ]
+     ] [
+       fhir:id [ fhir:v "Models" ] ;
+       fhir:name [ fhir:v "HL7 Hellas logical models" ] ;
+       fhir:description [ fhir:v "Logical models for Greece" ]
      ] ) ;
      fhir:resource ( [
        fhir:extension ( [
@@ -143,15 +147,167 @@
          ] ;
          fhir:value [
            a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekAddress> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekAddress" ]
+       ] ;
+       fhir:name [ fhir:v "Greek address logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek address derived from the [Logical models](./logical-models.html)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekContact> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekContact" ]
+       ] ;
+       fhir:name [ fhir:v "Greek contact point logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek contact point derived from the [Logical models](./logical-models.html)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekIdentifier> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekIdentifier" ]
+       ] ;
+       fhir:name [ fhir:v "Greek identifier logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek identifier (patient, practitioner, but also device) derived from the [Logical models](./logical-models.html)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekName> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekName" ]
+       ] ;
+       fhir:name [ fhir:v "Greek name logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek human name derived from the [Logical models](./logical-models.html)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekPatient> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekPatient" ]
+       ] ;
+       fhir:name [ fhir:v "Greek patient record logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek patient record derived from the [Logical model](./logical-models.html#patient)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekProfessional> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekProfessional" ]
+       ] ;
+       fhir:name [ fhir:v "Greek professional record logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek professional record derived from the [Logical model](./logical-models.html#professional)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekProvider> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekProvider" ]
+       ] ;
+       fhir:name [ fhir:v "Greek provider record logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek provider record derived from the [Logical model](./logical-models.html#provider)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:logical"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekService> ;
+         fhir:reference [ fhir:v "StructureDefinition/GreekService" ]
+       ] ;
+       fhir:name [ fhir:v "Greek service record logical model" ] ;
+       fhir:description [ fhir:v "FHIR logical model of Greek service record derived from the [Logical model](./logical-models.html#service)" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "Models" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
            fhir:v "StructureDefinition:resource"
          ]
        ] ) ;
        fhir:reference [
-         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/base-greek-patient> ;
-         fhir:reference [ fhir:v "StructureDefinition/base-greek-patient" ]
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base> ;
+         fhir:reference [ fhir:v "StructureDefinition/patient-base" ]
        ] ;
-       fhir:name [ fhir:v "Patient: Greek base recommendations" ] ;
-       fhir:description [ fhir:v "Greek base recommendations for Patient resource" ] ;
+       fhir:name [ fhir:v "Patient profile: Greek base recommendations" ] ;
+       fhir:description [ fhir:v "Greek base recommendations for Patient profile.\n\nThe patient record shall be compliant with EU and Greek base recommendations, and records/provides:\n\n- text, as a human interpretable/readable summary\n- place of birth (via extension)\n- identifier(s)\n- name(s) and father's and mother's names (via extensions)\n- telecom(s): contact information\n- gender\n- birthdate (and time, via extension)\n- address(es)\n- multiple births indicator, indicating which one in order was patient (indicating that patient has tween sibling(s)) and how many has been born (via extension)\n\n___to be discussed:___\n\n- deceased status/flag\n- patient's personal doctor\n- patient's record managing organization" ] ;
        fhir:isExample [ fhir:v false ] ;
        fhir:groupingId [ fhir:v "GrBase" ]
      ] [
@@ -162,38 +318,15 @@
          ] ;
          fhir:value [
            a fhir:String ;
-           fhir:v "Patient"
-         ]
-       ] ) ;
-       fhir:reference [
-         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/Base-Example-Patient> ;
-         fhir:reference [ fhir:v "Patient/Base-Example-Patient" ]
-       ] ;
-       fhir:name [ fhir:v "Patient example: Greek base with AMKA" ] ;
-       fhir:description [ fhir:v "Patient example with AMKA, Greek recommendation" ] ;
-       fhir:isExample [ fhir:v true ] ;
-       fhir:profile ( [
-         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/base-greek-patient"^^xsd:anyURI ;
-         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/base-greek-patient>
-       ] ) ;
-       fhir:groupingId [ fhir:v "GrBase" ]
-     ] [
-       fhir:extension ( [
-         fhir:url [
-           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
-           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
-         ] ;
-         fhir:value [
-           a fhir:String ;
            fhir:v "StructureDefinition:resource"
          ]
        ] ) ;
        fhir:reference [
-         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/core-greek-patient> ;
-         fhir:reference [ fhir:v "StructureDefinition/core-greek-patient" ]
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient> ;
+         fhir:reference [ fhir:v "StructureDefinition/greek-patient" ]
        ] ;
-       fhir:name [ fhir:v "Patient: Greek core requirements" ] ;
-       fhir:description [ fhir:v "Greek core requirements for Patient resource" ] ;
+       fhir:name [ fhir:v "Patient profile: Greek core requirements" ] ;
+       fhir:description [ fhir:v "Greek core requirements for Patient profile.\n\nThe patient record shall be compliant with EU and Greek core requirements, and records/provides:\n\n_TBD_" ] ;
        fhir:isExample [ fhir:v false ] ;
        fhir:groupingId [ fhir:v "GrCore" ]
      ] [
@@ -208,17 +341,206 @@
          ]
        ] ) ;
        fhir:reference [
-         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/Core-Example-Patient> ;
-         fhir:reference [ fhir:v "Patient/Core-Example-Patient" ]
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/George-Papadopoulos> ;
+         fhir:reference [ fhir:v "Patient/George-Papadopoulos" ]
        ] ;
-       fhir:name [ fhir:v "Patient example: Greek core" ] ;
-       fhir:description [ fhir:v "Patient example, Greek requirements" ] ;
+       fhir:name [ fhir:v "Patient record example" ] ;
+       fhir:description [ fhir:v "An example of patient record, Greek core requirements" ] ;
        fhir:isExample [ fhir:v true ] ;
        fhir:profile ( [
-         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/core-greek-patient"^^xsd:anyURI ;
-         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/core-greek-patient>
+         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"^^xsd:anyURI ;
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient>
        ] ) ;
        fhir:groupingId [ fhir:v "GrCore" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/No-Name-No-Address> ;
+         fhir:reference [ fhir:v "Patient/No-Name-No-Address" ]
+       ] ;
+       fhir:name [ fhir:v "Patient record example, missing name" ] ;
+       fhir:description [ fhir:v "An example of patient record with missing name, Greek core requirements" ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"^^xsd:anyURI ;
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient>
+       ] ) ;
+       fhir:groupingId [ fhir:v "GrCore" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/No-Structured-Name> ;
+         fhir:reference [ fhir:v "Patient/No-Structured-Name" ]
+       ] ;
+       fhir:name [ fhir:v "Patient record example, unstructured name" ] ;
+       fhir:description [ fhir:v "An example of patient record with unstructured name, Greek core requirements" ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"^^xsd:anyURI ;
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient>
+       ] ) ;
+       fhir:groupingId [ fhir:v "GrCore" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/With-Amka> ;
+         fhir:reference [ fhir:v "Patient/With-Amka" ]
+       ] ;
+       fhir:name [ fhir:v "Patient record example, with AMKA" ] ;
+       fhir:description [ fhir:v "An example of Patient record with AMKA, Greek base recommendations" ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base"^^xsd:anyURI ;
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base>
+       ] ) ;
+       fhir:groupingId [ fhir:v "GrBase" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/practitioner-base> ;
+         fhir:reference [ fhir:v "StructureDefinition/practitioner-base" ]
+       ] ;
+       fhir:name [ fhir:v "Practitioner profile: Greek base recommendations" ] ;
+       fhir:description [ fhir:v "Greek base recommendations for Practitioner profile.\n\nThe practitioner record shall be compliant with EU and Greek base recommendations, and records/provides:\n\n_TBD_" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "GrBase" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-practitioner> ;
+         fhir:reference [ fhir:v "StructureDefinition/greek-practitioner" ]
+       ] ;
+       fhir:name [ fhir:v "Practitioner profile: Greek core requirements" ] ;
+       fhir:description [ fhir:v "Greek core requirements for Practitioner profile.\n\nThe practitioner record shall be compliant with EU and Greek core requirements, and records/provides:\n\n_TBD_" ] ;
+       fhir:isExample [ fhir:v false ] ;
+       fhir:groupingId [ fhir:v "GrCore" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Practitioner"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Practitioner/Ioannis-Papageorgiou> ;
+         fhir:reference [ fhir:v "Practitioner/Ioannis-Papageorgiou" ]
+       ] ;
+       fhir:name [ fhir:v "Practitioner record example" ] ;
+       fhir:description [ fhir:v "An example of practitioner record, Greek base recommendations" ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-practitioner"^^xsd:anyURI ;
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-practitioner>
+       ] ) ;
+       fhir:groupingId [ fhir:v "GrCore" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Practitioner"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Practitioner/With-MedLic> ;
+         fhir:reference [ fhir:v "Practitioner/With-MedLic" ]
+       ] ;
+       fhir:name [ fhir:v "Practitioner record example, with medical license" ] ;
+       fhir:description [ fhir:v "An example of practitioner record with medical license, Greek base recommendations" ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/practitioner-base"^^xsd:anyURI ;
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/practitioner-base>
+       ] ) ;
+       fhir:groupingId [ fhir:v "GrBase" ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty> ;
+         fhir:reference [ fhir:v "CodeSystem/cs-practitioner-specialty" ]
+       ] ;
+       fhir:name [ fhir:v "Practitioner specialty concepts" ] ;
+       fhir:description [ fhir:v "Concepts defining practitioner's specialty" ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/tools/StructureDefinition/resource-information>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty> ;
+         fhir:reference [ fhir:v "ValueSet/vs-practitioner-specialty" ]
+       ] ;
+       fhir:name [ fhir:v "Practitioner specialty concepts' values" ] ;
+       fhir:description [ fhir:v "Concepts' values defining practitioner's specialty" ] ;
+       fhir:isExample [ fhir:v false ]
      ] ) ;
      fhir:page [
        fhir:extension ( [
@@ -307,6 +629,28 @@
            fhir:l fhir:use-cases.html
          ] ;
          fhir:title [ fhir:v "Use cases" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [
+             fhir:v "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status"^^xsd:anyURI ;
+             fhir:l <http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status>
+           ] ;
+           fhir:value [
+             a fhir:Code ;
+             fhir:v "informative"
+           ]
+         ] ) ;
+         fhir:source [
+           a fhir:Url ;
+           fhir:v "logical-models.html"^^xsd:anyURI ;
+           fhir:l fhir:logical-models.html
+         ] ;
+         fhir:name [
+           fhir:v "logical-models.html"^^xsd:anyURI ;
+           fhir:l fhir:logical-models.html
+         ] ;
+         fhir:title [ fhir:v "Logical models" ] ;
          fhir:generation [ fhir:v "markdown" ]
        ] [
          fhir:extension ( [

@@ -1,6 +1,38 @@
 {
   "codeSystems" : [
     {
+      "url" : "http://hl7.org/fhir/ValueSet/address-type",
+      "version" : "5.0.0",
+      "status" : "active",
+      "name" : "AddressType",
+      "title" : "AddressType",
+      "description" : "The type of an address (physical / postal).",
+      "systems" : ["http://hl7.org/fhir/address-type"],
+      "oids" : ["2.16.840.1.113883.4.642.3.69"],
+      "sources" : ["2.16.840.1.113883.4.642.3.69"],
+      "uses" : {
+      },
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements"
+    },
+    {
+      "url" : "http://hl7.org/fhir/ValueSet/address-use",
+      "version" : "5.0.0",
+      "status" : "active",
+      "name" : "AddressUse",
+      "title" : "AddressUse",
+      "description" : "The use of an address.",
+      "systems" : ["http://hl7.org/fhir/address-use"],
+      "oids" : ["2.16.840.1.113883.4.642.3.67"],
+      "sources" : ["2.16.840.1.113883.4.642.3.67"],
+      "uses" : {
+      },
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements"
+    },
+    {
       "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
       "version" : "5.0.0",
       "status" : "active",
@@ -12,8 +44,10 @@
       "sources" : ["2.16.840.1.113883.4.642.3.1"],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/all-languages",
@@ -27,8 +61,44 @@
       "sources" : ["2.16.840.1.113883.4.642.3.21"],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
+    },
+    {
+      "url" : "http://hl7.org/fhir/ValueSet/contact-point-system",
+      "version" : "5.0.0",
+      "status" : "active",
+      "name" : "ContactPointSystem",
+      "title" : "ContactPointSystem",
+      "description" : "Telecommunications form for contact point.",
+      "systems" : ["http://hl7.org/fhir/contact-point-system"],
+      "oids" : ["2.16.840.1.113883.4.642.3.71"],
+      "sources" : ["2.16.840.1.113883.4.642.3.71"],
+      "uses" : {
+      },
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
+    },
+    {
+      "url" : "http://hl7.org/fhir/ValueSet/contact-point-use",
+      "version" : "5.0.0",
+      "status" : "active",
+      "name" : "ContactPointUse",
+      "title" : "ContactPointUse",
+      "description" : "Use of contact point.",
+      "systems" : ["http://hl7.org/fhir/contact-point-use"],
+      "oids" : ["2.16.840.1.113883.4.642.3.73"],
+      "sources" : ["2.16.840.1.113883.4.642.3.73"],
+      "uses" : {
+      },
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
@@ -42,8 +112,10 @@
       "sources" : ["2.16.840.1.113883.4.642.3.45"],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -57,8 +129,10 @@
       "sources" : ["2.16.840.1.113883.4.642.3.57"],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -78,8 +152,10 @@
       ],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -101,8 +177,8 @@
       ],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/marital-status",
@@ -119,8 +195,8 @@
       "sources" : ["2.16.840.1.113883.4.642.3.29"],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/name-use",
@@ -134,23 +210,10 @@
       "sources" : ["2.16.840.1.113883.4.642.3.65"],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
-    },
-    {
-      "url" : "http://hl7.org/fhir/ValueSet/name-v3-representation",
-      "version" : "5.2.0",
-      "status" : "active",
-      "name" : "NameRepresentationUse",
-      "title" : "NameRepresentationUse",
-      "description" : "A set of codes for each different representation of a name.",
-      "systems" : ["http://terminology.hl7.org/CodeSystem/v3-EntityNameUse"],
-      "oids" : ["2.16.840.1.113883.4.642.3.909"],
-      "sources" : ["2.16.840.1.113883.4.642.3.909"],
-      "uses" : {
-      },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
     },
     {
       "url" : "http://hl7.org/fhir/ValueSet/patient-contactrelationship",
@@ -164,8 +227,23 @@
       "sources" : ["2.16.840.1.113883.4.642.3.1130"],
       "uses" : {
       },
-      "StructureDefinition-core-greek-patient.html" : "Patient: Greek core requirements",
-      "StructureDefinition-base-greek-patient.html" : "Patient: Greek base recommendations"
+      "StructureDefinition-patient-base.html" : "Patient profile: Greek base recommendations",
+      "StructureDefinition-greek-patient.html" : "Patient profile: Greek core requirements"
+    },
+    {
+      "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty",
+      "version" : "0.0.1-draft",
+      "status" : "draft",
+      "name" : "Practitioner_Specialties",
+      "title" : "Practitioner specialty concepts' values",
+      "description" : "Concepts' values defining practitioner's specialty",
+      "systems" : [
+        "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"
+      ],
+      "uses" : {
+      },
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
     }
   ]
 }

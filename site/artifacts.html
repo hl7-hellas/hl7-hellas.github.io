@@ -44,8 +44,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"9"}
-    h3,h4,h5,h6{--heading-prefix:"9.0"}</style>
+    <style type="text/css">h2{--heading-prefix:"10"}
+    h3,h4,h5,h6{--heading-prefix:"10.0"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -112,6 +112,9 @@
   </li>
   <li>
     <a href="use-cases.html">Use cases</a>
+  </li>
+  <li>
+    <a href="logical-models.html">Logical models</a>
   </li>
   <li class="dropdown">
     <a data-toggle="dropdown" href="#" class="dropdown-toggle">Specification
@@ -185,7 +188,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          <a href="#1">HL7 Hellas base profiles</a>
       </li>
       <li>
-         <a href="#2">HL7 Hellas case profiles</a>
+         <a href="#2">HL7 Hellas core profiles</a>
+      </li>
+      <li>
+         <a href="#3">HL7 Hellas logical models</a>
+      </li>
+      <li>
+         <a href="#4">Terminology: Value Sets</a>
+      </li>
+      <li>
+         <a href="#5">Terminology: Code Systems</a>
       </li>
    </ul>
 </div>
@@ -195,52 +207,252 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
    <p>This page provides a list of the FHIR artifacts defined as part of this implementation guide.</p>
    <a name="1"> </a>
    <h3>HL7 Hellas base profiles </h3>
-    <p>Base profiles for the Greece</p>
+    <p>Base profiles for Greece</p>
 <table class="grid">
       <col style="width:20%"/>
       <tbody>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-base-greek-patient.html"
-                  title="StructureDefinition/base-greek-patient">Patient: Greek base recommendations</a>
+               <a href="StructureDefinition-patient-base.html"
+                  title="StructureDefinition/patient-base">Patient profile: Greek base recommendations</a>
             </td>
             <td>
-<p>Greek base recommendations for Patient resource</p>
+<p>Greek base recommendations for Patient profile.</p>
+
+<p>The patient record shall be compliant with EU and Greek base recommendations, and records/provides:</p>
+
+<ul>
+  <li>text, as a human interpretable/readable summary</li>
+  <li>place of birth (via extension)</li>
+  <li>identifier(s)</li>
+  <li>name(s) and father's and mother's names (via extensions)</li>
+  <li>telecom(s): contact information</li>
+  <li>gender</li>
+  <li>birthdate (and time, via extension)</li>
+  <li>address(es)</li>
+  <li>multiple births indicator, indicating which one in order was patient (indicating that patient has tween sibling(s)) and how many has been born (via extension)</li>
+</ul>
+
+<p><strong><em>to be discussed:</em></strong></p>
+
+<ul>
+  <li>deceased status/flag</li>
+  <li>patient's personal doctor</li>
+  <li>patient's record managing organization</li>
+</ul>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Patient-Base-Example-Patient.html"
-                  title="Patient/Base-Example-Patient">Patient example: Greek base with AMKA</a>
+               <a href="Patient-With-Amka.html" title="Patient/With-Amka">Patient record example, with AMKA</a>
             </td>
             <td>
-<p>Patient example with AMKA, Greek recommendation</p>
+<p>An example of Patient record with AMKA, Greek base recommendations</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-practitioner-base.html"
+                  title="StructureDefinition/practitioner-base">Practitioner profile: Greek base recommendations</a>
+            </td>
+            <td>
+<p>Greek base recommendations for Practitioner profile.</p>
+
+<p>The practitioner record shall be compliant with EU and Greek base recommendations, and records/provides:</p>
+
+<p><em>TBD</em></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Practitioner-With-MedLic.html" title="Practitioner/With-MedLic">Practitioner record example, with medical license</a>
+            </td>
+            <td>
+<p>An example of practitioner record with medical license, Greek base recommendations</p>
 </td>
          </tr>
       </tbody>
    </table>
    <a name="2"> </a>
-   <h3>HL7 Hellas case profiles </h3>
-    <p>Core profiles for the Greece</p>
+   <h3>HL7 Hellas core profiles </h3>
+    <p>Core profiles for Greece</p>
 <table class="grid">
       <col style="width:20%"/>
       <tbody>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-core-greek-patient.html"
-                  title="StructureDefinition/core-greek-patient">Patient: Greek core requirements</a>
+               <a href="StructureDefinition-greek-patient.html"
+                  title="StructureDefinition/greek-patient">Patient profile: Greek core requirements</a>
             </td>
             <td>
-<p>Greek core requirements for Patient resource</p>
+<p>Greek core requirements for Patient profile.</p>
+
+<p>The patient record shall be compliant with EU and Greek core requirements, and records/provides:</p>
+
+<p><em>TBD</em></p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="Patient-Core-Example-Patient.html"
-                  title="Patient/Core-Example-Patient">Patient example: Greek core</a>
+               <a href="Patient-George-Papadopoulos.html"
+                  title="Patient/George-Papadopoulos">Patient record example</a>
             </td>
             <td>
-<p>Patient example, Greek requirements</p>
+<p>An example of patient record, Greek core requirements</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-No-Name-No-Address.html"
+                  title="Patient/No-Name-No-Address">Patient record example, missing name</a>
+            </td>
+            <td>
+<p>An example of patient record with missing name, Greek core requirements</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-No-Structured-Name.html"
+                  title="Patient/No-Structured-Name">Patient record example, unstructured name</a>
+            </td>
+            <td>
+<p>An example of patient record with unstructured name, Greek core requirements</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-greek-practitioner.html"
+                  title="StructureDefinition/greek-practitioner">Practitioner profile: Greek core requirements</a>
+            </td>
+            <td>
+<p>Greek core requirements for Practitioner profile.</p>
+
+<p>The practitioner record shall be compliant with EU and Greek core requirements, and records/provides:</p>
+
+<p><em>TBD</em></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Practitioner-Ioannis-Papageorgiou.html"
+                  title="Practitioner/Ioannis-Papageorgiou">Practitioner record example</a>
+            </td>
+            <td>
+<p>An example of practitioner record, Greek base recommendations</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="3"> </a>
+   <h3>HL7 Hellas logical models </h3>
+    <p>Logical models for Greece</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekAddress.html"
+                  title="StructureDefinition/GreekAddress">Greek address logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek address derived from the <a href="./logical-models.html">Logical models</a></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekContact.html"
+                  title="StructureDefinition/GreekContact">Greek contact point logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek contact point derived from the <a href="./logical-models.html">Logical models</a></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekIdentifier.html"
+                  title="StructureDefinition/GreekIdentifier">Greek identifier logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek identifier (patient, practitioner, but also device) derived from the <a href="./logical-models.html">Logical models</a></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekName.html"
+                  title="StructureDefinition/GreekName">Greek name logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek human name derived from the <a href="./logical-models.html">Logical models</a></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekPatient.html"
+                  title="StructureDefinition/GreekPatient">Greek patient record logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek patient record derived from the <a href="./logical-models.html#patient">Logical model</a></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekProfessional.html"
+                  title="StructureDefinition/GreekProfessional">Greek professional record logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek professional record derived from the <a href="./logical-models.html#professional">Logical model</a></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekProvider.html"
+                  title="StructureDefinition/GreekProvider">Greek provider record logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek provider record derived from the <a href="./logical-models.html#provider">Logical model</a></p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-GreekService.html"
+                  title="StructureDefinition/GreekService">Greek service record logical model</a>
+            </td>
+            <td>
+<p>FHIR logical model of Greek service record derived from the <a href="./logical-models.html#service">Logical model</a></p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="4"> </a>
+   <h3>Terminology: Value Sets </h3>
+    <p>These define sets of codes used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-vs-practitioner-specialty.html"
+                  title="ValueSet/vs-practitioner-specialty">Practitioner specialty concepts' values</a>
+            </td>
+            <td>
+<p>Concepts' values defining practitioner's specialty</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="5"> </a>
+   <h3>Terminology: Code Systems </h3>
+    <p>These define new code systems used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-cs-practitioner-specialty.html"
+                  title="CodeSystem/cs-practitioner-specialty">Practitioner specialty concepts</a>
+            </td>
+            <td>
+<p>Concepts defining practitioner's specialty</p>
 </td>
          </tr>
       </tbody>
@@ -263,7 +475,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://hl7-hellas.gr/">HL7 Hellas</a>.  Package hl7.fhir.gr.base-and-core-r5#0.0.1-draft based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R5/">FHIR 5.0.0</a>. Generated <span title="Fri, Dec 12, 2025 14:09+0200">2025-12-12</span>
+          IG &#169; 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://hl7-hellas.gr/">HL7 Hellas</a>.  Package hl7.fhir.gr.base-and-core-r5#0.0.1-draft based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R5/">FHIR 5.0.0</a>. Generated <span title="Wed, Jan 14, 2026 09:59+0200">2026-01-14</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -9,15 +9,37 @@
 * [Change log](changes.md)
 * [Downloads](downloads.md)
 * [Glossary](glossary.md)
+* [Logical models](logical-models.md)
 * [Support](support.md)
 * [Use cases](use-cases.md)
 
 ## Resources
 
+### CodeSystems
+
+* [Practitioner specialty concepts](CodeSystem-cs-practitioner-specialty.md)
+
+### ValueSets
+
+* [Practitioner specialty concepts' values](ValueSet-vs-practitioner-specialty.md)
+
+### Logicals
+
+* [Greek address logical model](StructureDefinition-GreekAddress.md)
+* [Greek contact point logical model](StructureDefinition-GreekContact.md)
+* [Greek identifier logical model](StructureDefinition-GreekIdentifier.md)
+* [Greek name logical model](StructureDefinition-GreekName.md)
+* [Greek patient record logical model](StructureDefinition-GreekPatient.md)
+* [Greek professional record logical model](StructureDefinition-GreekProfessional.md)
+* [Greek provider record logical model](StructureDefinition-GreekProvider.md)
+* [Greek service record logical model](StructureDefinition-GreekService.md)
+
 ### Resource Profiles
 
-* [Patient: Greek base recommendations](StructureDefinition-base-greek-patient.md)
-* [Patient: Greek core requirements](StructureDefinition-core-greek-patient.md)
+* [Patient profile: Greek core requirements](StructureDefinition-greek-patient.md)
+* [Practitioner profile: Greek core requirements](StructureDefinition-greek-practitioner.md)
+* [Patient profile: Greek base recommendations](StructureDefinition-patient-base.md)
+* [Practitioner profile: Greek base recommendations](StructureDefinition-practitioner-base.md)
 
 ### ImplementationGuides
 
@@ -25,5 +47,9 @@
 
 ### Examples
 
-* [Base-Example-Patient (Patient)](Patient-Base-Example-Patient.md)
-* [Core-Example-Patient (Patient)](Patient-Core-Example-Patient.md)
+* [George-Papadopoulos (Patient)](Patient-George-Papadopoulos.md)
+* [No-Name-No-Address (Patient)](Patient-No-Name-No-Address.md)
+* [No-Structured-Name (Patient)](Patient-No-Structured-Name.md)
+* [With-Amka (Patient)](Patient-With-Amka.md)
+* [Ioannis-Papageorgiou (Practitioner)](Practitioner-Ioannis-Papageorgiou.md)
+* [With-MedLic (Practitioner)](Practitioner-With-MedLic.md)

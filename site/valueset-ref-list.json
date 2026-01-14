@@ -1,3 +1,19 @@
 {
-  "codeSystems" : []
+  "codeSystems" : [
+    {
+      "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty",
+      "version" : "0.0.1-draft",
+      "status" : "draft",
+      "name" : "Practitioner_Specialties",
+      "title" : "Practitioner specialty concepts' values",
+      "description" : "Concepts' values defining practitioner's specialty",
+      "systems" : [
+        "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"
+      ],
+      "uses" : {
+      },
+      "StructureDefinition-greek-practitioner.html" : "Practitioner profile: Greek core requirements",
+      "StructureDefinition-practitioner-base.html" : "Practitioner profile: Greek base recommendations"
+    }
+  ]
 }

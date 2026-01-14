@@ -51,7 +51,7 @@
     </extension>
     <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
     <packageId value="hl7.terminology.r5"/>
-    <version value="7.0.0"/>
+    <version value="7.0.1"/>
   </dependsOn>
   <dependsOn id="hl7ext">
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
@@ -68,50 +68,137 @@
   </dependsOn>
   <definition>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
-      <valueCode value="hl7.fhir.uv.tools.r5#0.8.0"/>
+      <valueCode value="hl7.fhir.uv.tools.r5#0.9.0"/>
     </extension>
     <grouping id="GrBase">
       <name value="HL7 Hellas base profiles"/>
-      <description value="Base profiles for the Greece"/>
+      <description value="Base profiles for Greece"/>
     </grouping>
     <grouping id="GrCore">
-      <name value="HL7 Hellas case profiles"/>
-      <description value="Core profiles for the Greece"/>
+      <name value="HL7 Hellas core profiles"/>
+      <description value="Core profiles for Greece"/>
+    </grouping>
+    <grouping id="Models">
+      <name value="HL7 Hellas logical models"/>
+      <description value="Logical models for Greece"/>
     </grouping>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekAddress"/>
+      </reference>
+      <name value="Greek address logical model"/>
+      <description value="FHIR logical model of Greek address derived from the [Logical models](./logical-models.html)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekContact"/>
+      </reference>
+      <name value="Greek contact point logical model"/>
+      <description value="FHIR logical model of Greek contact point derived from the [Logical models](./logical-models.html)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekIdentifier"/>
+      </reference>
+      <name value="Greek identifier logical model"/>
+      <description value="FHIR logical model of Greek identifier (patient, practitioner, but also device) derived from the [Logical models](./logical-models.html)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekName"/>
+      </reference>
+      <name value="Greek name logical model"/>
+      <description value="FHIR logical model of Greek human name derived from the [Logical models](./logical-models.html)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekPatient"/>
+      </reference>
+      <name value="Greek patient record logical model"/>
+      <description value="FHIR logical model of Greek patient record derived from the [Logical model](./logical-models.html#patient)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekProfessional"/>
+      </reference>
+      <name value="Greek professional record logical model"/>
+      <description value="FHIR logical model of Greek professional record derived from the [Logical model](./logical-models.html#professional)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekProvider"/>
+      </reference>
+      <name value="Greek provider record logical model"/>
+      <description value="FHIR logical model of Greek provider record derived from the [Logical model](./logical-models.html#provider)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:logical"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/GreekService"/>
+      </reference>
+      <name value="Greek service record logical model"/>
+      <description value="FHIR logical model of Greek service record derived from the [Logical model](./logical-models.html#service)"/>
+      <isExample value="false"/>
+      <groupingId value="Models"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/base-greek-patient"/>
+        <reference value="StructureDefinition/patient-base"/>
       </reference>
-      <name value="Patient: Greek base recommendations"/>
-      <description value="Greek base recommendations for Patient resource"/>
+      <name value="Patient profile: Greek base recommendations"/>
+      <description value="Greek base recommendations for Patient profile.&#xA;&#xA;The patient record shall be compliant with EU and Greek base recommendations, and records/provides:&#xA;&#xA;- text, as a human interpretable/readable summary&#xA;- place of birth (via extension)&#xA;- identifier(s)&#xA;- name(s) and father's and mother's names (via extensions)&#xA;- telecom(s): contact information&#xA;- gender&#xA;- birthdate (and time, via extension)&#xA;- address(es)&#xA;- multiple births indicator, indicating which one in order was patient (indicating that patient has tween sibling(s)) and how many has been born (via extension)&#xA;&#xA;___to be discussed:___&#xA;&#xA;- deceased status/flag&#xA;- patient's personal doctor&#xA;- patient's record managing organization"/>
       <isExample value="false"/>
       <groupingId value="GrBase"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Patient"/>
-      </extension>
-      <reference>
-        <reference value="Patient/Base-Example-Patient"/>
-      </reference>
-      <name value="Patient example: Greek base with AMKA"/>
-      <description value="Patient example with AMKA, Greek recommendation"/>
-      <isExample value="true"/>
-      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/base-greek-patient"/>
-      <groupingId value="GrBase"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/core-greek-patient"/>
+        <reference value="StructureDefinition/greek-patient"/>
       </reference>
-      <name value="Patient: Greek core requirements"/>
-      <description value="Greek core requirements for Patient resource"/>
+      <name value="Patient profile: Greek core requirements"/>
+      <description value="Greek core requirements for Patient profile.&#xA;&#xA;The patient record shall be compliant with EU and Greek core requirements, and records/provides:&#xA;&#xA;_TBD_"/>
       <isExample value="false"/>
       <groupingId value="GrCore"/>
     </resource>
@@ -120,13 +207,124 @@
         <valueString value="Patient"/>
       </extension>
       <reference>
-        <reference value="Patient/Core-Example-Patient"/>
+        <reference value="Patient/George-Papadopoulos"/>
       </reference>
-      <name value="Patient example: Greek core"/>
-      <description value="Patient example, Greek requirements"/>
+      <name value="Patient record example"/>
+      <description value="An example of patient record, Greek core requirements"/>
       <isExample value="true"/>
-      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/core-greek-patient"/>
+      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"/>
       <groupingId value="GrCore"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/No-Name-No-Address"/>
+      </reference>
+      <name value="Patient record example, missing name"/>
+      <description value="An example of patient record with missing name, Greek core requirements"/>
+      <isExample value="true"/>
+      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"/>
+      <groupingId value="GrCore"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/No-Structured-Name"/>
+      </reference>
+      <name value="Patient record example, unstructured name"/>
+      <description value="An example of patient record with unstructured name, Greek core requirements"/>
+      <isExample value="true"/>
+      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"/>
+      <groupingId value="GrCore"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/With-Amka"/>
+      </reference>
+      <name value="Patient record example, with AMKA"/>
+      <description value="An example of Patient record with AMKA, Greek base recommendations"/>
+      <isExample value="true"/>
+      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base"/>
+      <groupingId value="GrBase"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/practitioner-base"/>
+      </reference>
+      <name value="Practitioner profile: Greek base recommendations"/>
+      <description value="Greek base recommendations for Practitioner profile.&#xA;&#xA;The practitioner record shall be compliant with EU and Greek base recommendations, and records/provides:&#xA;&#xA;_TBD_"/>
+      <isExample value="false"/>
+      <groupingId value="GrBase"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/greek-practitioner"/>
+      </reference>
+      <name value="Practitioner profile: Greek core requirements"/>
+      <description value="Greek core requirements for Practitioner profile.&#xA;&#xA;The practitioner record shall be compliant with EU and Greek core requirements, and records/provides:&#xA;&#xA;_TBD_"/>
+      <isExample value="false"/>
+      <groupingId value="GrCore"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/Ioannis-Papageorgiou"/>
+      </reference>
+      <name value="Practitioner record example"/>
+      <description value="An example of practitioner record, Greek base recommendations"/>
+      <isExample value="true"/>
+      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-practitioner"/>
+      <groupingId value="GrCore"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/With-MedLic"/>
+      </reference>
+      <name value="Practitioner record example, with medical license"/>
+      <description value="An example of practitioner record with medical license, Greek base recommendations"/>
+      <isExample value="true"/>
+      <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/practitioner-base"/>
+      <groupingId value="GrBase"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/cs-practitioner-specialty"/>
+      </reference>
+      <name value="Practitioner specialty concepts"/>
+      <description value="Concepts defining practitioner's specialty"/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/vs-practitioner-specialty"/>
+      </reference>
+      <name value="Practitioner specialty concepts' values"/>
+      <description value="Concepts' values defining practitioner's specialty"/>
+      <isExample value="false"/>
     </resource>
     <page>
       <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
@@ -161,6 +359,15 @@
         <sourceUrl value="use-cases.html"/>
         <name value="use-cases.html"/>
         <title value="Use cases"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
+          <valueCode value="informative"/>
+        </extension>
+        <sourceUrl value="logical-models.html"/>
+        <name value="logical-models.html"/>
+        <title value="Logical models"/>
         <generation value="markdown"/>
       </page>
       <page>

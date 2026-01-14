@@ -1,1 +1,2 @@
 URL,Version,Status,OIDs,Name,Title,Description,Uses,Used,Sources
+https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty,0.0.1-draft,draft,,Practitioner_Specialties,Practitioner specialty concepts' values,"Concepts' values defining practitioner's specialty",,"Internal"
