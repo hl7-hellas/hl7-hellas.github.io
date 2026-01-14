@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="No-Name-No-Address"/>
+  <meta>
+    <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"/>
+    <profile value="http://hl7.eu/fhir/base-r5/StructureDefinition/patient-eu-core"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><h1>Temporarily Unknown, male</h1><table><tr><td>AMKA</td><td>60121599819</td></tr><tr><td>Born</td><td>1960-12-15</td></tr><tr><td>Address</td><td>Temporarily Unknown</td><td>Additional</td><td>/</td></tr></table></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="NIIP"/>
+        <display value="National Insurance Payor Identifier (Payor)"/>
+      </coding>
+    </type>
+    <system value="urn:oid:2.16.840.1.113883.2.25.3.4.1.1.2"/>
+    <value value="60121599819"/>
+  </identifier>
+  <name>
+    <extension url="http://hl7.org/fhir/StructureDefinition/data-absent-reason">
+      <valueCode value="temp-unknown"/>
+    </extension>
+    <text value="Name is unknown"/>
+  </name>
+  <gender value="male"/>
+  <birthDate value="1960-12-15"/>
+  <address>
+    <extension url="http://hl7.org/fhir/StructureDefinition/data-absent-reason">
+      <valueCode value="temp-unknown"/>
+    </extension>
+    <text value="Address is unknown"/>
+  </address>
+</Patient>

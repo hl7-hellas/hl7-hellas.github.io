@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="vs-practitioner-specialty"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet vs-practitioner-specialty</b></p><a name="vs-practitioner-specialty"> </a><a name="hcvs-practitioner-specialty"> </a><ul><li>Include all codes defined in <a href="CodeSystem-cs-practitioner-specialty.html"><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.0.1-draft</span></li></ul></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm">
+    <valueInteger value="0">
+      <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom">
+        <valueCanonical value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"/>
+      </extension>
+    </valueInteger>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
+    <valueCode value="draft">
+      <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom">
+        <valueCanonical value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"/>
+      </extension>
+    </valueCode>
+  </extension>
+  <url value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty"/>
+  <version value="0.0.1-draft"/>
+  <name value="Practitioner_Specialties"/>
+  <title value="Practitioner specialty concepts' values"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-01-14T09:59:01+02:00"/>
+  <publisher value="HL7 Hellas"/>
+  <contact>
+    <name value="HL7 Hellas"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://hl7-hellas.gr/"/>
+    </telecom>
+  </contact>
+  <contact>
+    <name value="HL7 Hellas"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://hl7-hellas.gr/"/>
+    </telecom>
+  </contact>
+  <description value="Concepts' values defining practitioner's specialty"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="GR"/>
+    </coding>
+  </jurisdiction>
+  <immutable value="true"/>
+  <copyright value="HL7 Hellas"/>
+  <compose>
+    <include>
+      <system value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"/>
+    </include>
+  </compose>
+</ValueSet>

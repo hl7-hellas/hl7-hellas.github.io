@@ -1,0 +1,64 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "vs-practitioner-specialty",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet vs-practitioner-specialty</b></p><a name=\"vs-practitioner-specialty\"> </a><a name=\"hcvs-practitioner-specialty\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-cs-practitioner-specialty.html\"><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.0.1-draft</span></li></ul></div>"
+  },
+  "extension" : [{
+    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm",
+    "valueInteger" : 0,
+    "_valueInteger" : {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom",
+        "valueCanonical" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"
+      }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
+    "valueCode" : "draft",
+    "_valueCode" : {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom",
+        "valueCanonical" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"
+      }]
+    }
+  }],
+  "url" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty",
+  "version" : "0.0.1-draft",
+  "name" : "Practitioner_Specialties",
+  "title" : "Practitioner specialty concepts' values",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-01-14T09:59:01+02:00",
+  "publisher" : "HL7 Hellas",
+  "contact" : [{
+    "name" : "HL7 Hellas",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://hl7-hellas.gr/"
+    }]
+  },
+  {
+    "name" : "HL7 Hellas",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://hl7-hellas.gr/"
+    }]
+  }],
+  "description" : "Concepts' values defining practitioner's specialty",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "GR"
+    }]
+  }],
+  "immutable" : true,
+  "copyright" : "HL7 Hellas",
+  "compose" : {
+    "include" : [{
+      "system" : "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"
+    }]
+  }
+}

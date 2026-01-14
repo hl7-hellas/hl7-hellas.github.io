@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="cs-practitioner-specialty"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem cs-practitioner-specialty</b></p><a name="cs-practitioner-specialty"> </a><a name="hccs-practitioner-specialty"> </a><p>This case-insensitive code system <code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">1<a name="cs-practitioner-specialty-1"> </a></td><td>ΑΛΛΕΡΓΙΟΛΟΓΟΣ</td><td>ΑΛΛΕΡΓΙΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">3<a name="cs-practitioner-specialty-3"> </a></td><td>ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ</td><td>ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">4<a name="cs-practitioner-specialty-4"> </a></td><td>ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ</td><td>ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ</td></tr><tr><td style="white-space:nowrap">5<a name="cs-practitioner-specialty-5"> </a></td><td>ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ</td><td>ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">6<a name="cs-practitioner-specialty-6"> </a></td><td>ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ</td><td>ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">7<a name="cs-practitioner-specialty-7"> </a></td><td>ΕΛΕΓΚΤΗΣ</td><td>ΕΛΕΓΚΤΗΣ</td></tr><tr><td style="white-space:nowrap">8<a name="cs-practitioner-specialty-8"> </a></td><td>ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ</td><td>ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ</td></tr><tr><td style="white-space:nowrap">9<a name="cs-practitioner-specialty-9"> </a></td><td>ΚΑΡΔΙΟΛΟΓΟΣ</td><td>ΚΑΡΔΙΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">10<a name="cs-practitioner-specialty-10"> </a></td><td>ΝΕΥΡΟΛΟΓΟΣ</td><td>ΝΕΥΡΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">11<a name="cs-practitioner-specialty-11"> </a></td><td>ΟΡΘΟΠΕΔΙΚΟΣ</td><td>ΟΡΘΟΠΕΔΙΚΟΣ</td></tr><tr><td style="white-space:nowrap">12<a name="cs-practitioner-specialty-12"> </a></td><td>ΟΥΡΟΛΟΓΟΣ</td><td>ΟΥΡΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">13<a name="cs-practitioner-specialty-13"> </a></td><td>ΟΦΘΑΛΜΙΑΤΡΟΣ</td><td>ΟΦΘΑΛΜΙΑΤΡΟΣ</td></tr><tr><td style="white-space:nowrap">14<a name="cs-practitioner-specialty-14"> </a></td><td>ΠΑΘΟΛΟΓΟΣ</td><td>ΠΑΘΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">15<a name="cs-practitioner-specialty-15"> </a></td><td>ΠΑΙΔΙΑΤΡΟΣ</td><td>ΠΑΙΔΙΑΤΡΟΣ</td></tr><tr><td style="white-space:nowrap">16<a name="cs-practitioner-specialty-16"> </a></td><td>ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ</td><td>ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">17<a name="cs-practitioner-specialty-17"> </a></td><td>ΡΕΥΜΑΤΟΛΟΓΟΣ</td><td>ΡΕΥΜΑΤΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">18<a name="cs-practitioner-specialty-18"> </a></td><td>ΦΑΡΜΑΚΟΠΟΙΟΣ</td><td>ΦΑΡΜΑΚΟΠΟΙΟΣ</td></tr><tr><td style="white-space:nowrap">19<a name="cs-practitioner-specialty-19"> </a></td><td>ΧΕΙΡΟΥΡΓΟΣ</td><td>ΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style="white-space:nowrap">20<a name="cs-practitioner-specialty-20"> </a></td><td>ΨΥΧΙΑΤΡΟΣ</td><td>ΨΥΧΙΑΤΡΟΣ</td></tr><tr><td style="white-space:nowrap">21<a name="cs-practitioner-specialty-21"> </a></td><td>ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ</td><td>ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">22<a name="cs-practitioner-specialty-22"> </a></td><td>ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ</td><td>ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style="white-space:nowrap">23<a name="cs-practitioner-specialty-23"> </a></td><td>ΑΙΜΑΤΟΛΟΓΟΣ</td><td>ΑΙΜΑΤΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">24<a name="cs-practitioner-specialty-24"> </a></td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ</td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ</td></tr><tr><td style="white-space:nowrap">25<a name="cs-practitioner-specialty-25"> </a></td><td>ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ</td><td>ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">26<a name="cs-practitioner-specialty-26"> </a></td><td>ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ</td><td>ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">27<a name="cs-practitioner-specialty-27"> </a></td><td>ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td>ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style="white-space:nowrap">28<a name="cs-practitioner-specialty-28"> </a></td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ</td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ</td></tr><tr><td style="white-space:nowrap">29<a name="cs-practitioner-specialty-29"> </a></td><td>ΙΑΤΡΟΔΙΚΑΣΤΗΣ</td><td>ΙΑΤΡΟΔΙΚΑΣΤΗΣ</td></tr><tr><td style="white-space:nowrap">30<a name="cs-practitioner-specialty-30"> </a></td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ</td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ</td></tr><tr><td style="white-space:nowrap">31<a name="cs-practitioner-specialty-31"> </a></td><td>ΚΥΤΤΑΡΟΛΟΓΟΣ</td><td>ΚΥΤΤΑΡΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">32<a name="cs-practitioner-specialty-32"> </a></td><td>ΜΙΚΡΟΒΙΟΛΟΓΟΣ</td><td>ΜΙΚΡΟΒΙΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">33<a name="cs-practitioner-specialty-33"> </a></td><td>ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ</td><td>ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style="white-space:nowrap">34<a name="cs-practitioner-specialty-34"> </a></td><td>ΝΕΦΡΟΛΟΓΟΣ</td><td>ΝΕΦΡΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">35<a name="cs-practitioner-specialty-35"> </a></td><td>ΟΔΟΝΤΙΑΤΡΟΣ</td><td>ΟΔΟΝΤΙΑΤΡΟΣ</td></tr><tr><td style="white-space:nowrap">36<a name="cs-practitioner-specialty-36"> </a></td><td>ΟΡΘΟΔΟΝΤΙΚΟΣ</td><td>ΟΡΘΟΔΟΝΤΙΚΟΣ</td></tr><tr><td style="white-space:nowrap">37<a name="cs-practitioner-specialty-37"> </a></td><td>ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ</td><td>ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ</td></tr><tr><td style="white-space:nowrap">38<a name="cs-practitioner-specialty-38"> </a></td><td>ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ</td><td>ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ</td></tr><tr><td style="white-space:nowrap">39<a name="cs-practitioner-specialty-39"> </a></td><td>ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ</td><td>ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ</td></tr><tr><td style="white-space:nowrap">40<a name="cs-practitioner-specialty-40"> </a></td><td>ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td>ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style="white-space:nowrap">41<a name="cs-practitioner-specialty-41"> </a></td><td>ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ</td><td>ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ</td></tr><tr><td style="white-space:nowrap">42<a name="cs-practitioner-specialty-42"> </a></td><td>ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ</td><td>ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ</td></tr><tr><td style="white-space:nowrap">43<a name="cs-practitioner-specialty-43"> </a></td><td>ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ</td><td>ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ</td></tr><tr><td style="white-space:nowrap">44<a name="cs-practitioner-specialty-44"> </a></td><td>ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ</td><td>ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ</td></tr><tr><td style="white-space:nowrap">45<a name="cs-practitioner-specialty-45"> </a></td><td>ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ</td><td>ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">46<a name="cs-practitioner-specialty-46"> </a></td><td>ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ</td><td>ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ</td></tr><tr><td style="white-space:nowrap">47<a name="cs-practitioner-specialty-47"> </a></td><td>ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ</td><td>ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ</td></tr><tr><td style="white-space:nowrap">48<a name="cs-practitioner-specialty-48"> </a></td><td>ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ</td><td>ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ</td></tr><tr><td style="white-space:nowrap">49<a name="cs-practitioner-specialty-49"> </a></td><td>ΑΝΕΥ</td><td>ΑΝΕΥ</td></tr><tr><td style="white-space:nowrap">50<a name="cs-practitioner-specialty-50"> </a></td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ</td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ</td></tr><tr><td style="white-space:nowrap">51<a name="cs-practitioner-specialty-51"> </a></td><td>ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ</td><td>ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ</td></tr></table></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm">
+    <valueInteger value="0">
+      <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom">
+        <valueCanonical value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"/>
+      </extension>
+    </valueInteger>
+  </extension>
+  <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
+    <valueCode value="draft">
+      <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom">
+        <valueCanonical value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"/>
+      </extension>
+    </valueCode>
+  </extension>
+  <url value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"/>
+  <version value="0.0.1-draft"/>
+  <name value="Practitioner_Specialty"/>
+  <title value="Practitioner specialty concepts"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-01-14T09:59:01+02:00"/>
+  <publisher value="HL7 Hellas"/>
+  <contact>
+    <name value="HL7 Hellas"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://hl7-hellas.gr/"/>
+    </telecom>
+  </contact>
+  <contact>
+    <name value="HL7 Hellas"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://hl7-hellas.gr/"/>
+    </telecom>
+  </contact>
+  <description value="Concepts defining practitioner's specialty"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="GR"/>
+    </coding>
+  </jurisdiction>
+  <copyright value="HL7 Hellas"/>
+  <caseSensitive value="false"/>
+  <content value="complete"/>
+  <count value="50"/>
+  <concept>
+    <code value="1"/>
+    <display value="ΑΛΛΕΡΓΙΟΛΟΓΟΣ"/>
+    <definition value="ΑΛΛΕΡΓΙΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="3"/>
+    <display value="ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ"/>
+    <definition value="ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="4"/>
+    <display value="ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ"/>
+    <definition value="ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ"/>
+  </concept>
+  <concept>
+    <code value="5"/>
+    <display value="ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ"/>
+    <definition value="ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="6"/>
+    <display value="ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ"/>
+    <definition value="ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="7"/>
+    <display value="ΕΛΕΓΚΤΗΣ"/>
+    <definition value="ΕΛΕΓΚΤΗΣ"/>
+  </concept>
+  <concept>
+    <code value="8"/>
+    <display value="ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ"/>
+    <definition value="ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ"/>
+  </concept>
+  <concept>
+    <code value="9"/>
+    <display value="ΚΑΡΔΙΟΛΟΓΟΣ"/>
+    <definition value="ΚΑΡΔΙΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="10"/>
+    <display value="ΝΕΥΡΟΛΟΓΟΣ"/>
+    <definition value="ΝΕΥΡΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="11"/>
+    <display value="ΟΡΘΟΠΕΔΙΚΟΣ"/>
+    <definition value="ΟΡΘΟΠΕΔΙΚΟΣ"/>
+  </concept>
+  <concept>
+    <code value="12"/>
+    <display value="ΟΥΡΟΛΟΓΟΣ"/>
+    <definition value="ΟΥΡΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="13"/>
+    <display value="ΟΦΘΑΛΜΙΑΤΡΟΣ"/>
+    <definition value="ΟΦΘΑΛΜΙΑΤΡΟΣ"/>
+  </concept>
+  <concept>
+    <code value="14"/>
+    <display value="ΠΑΘΟΛΟΓΟΣ"/>
+    <definition value="ΠΑΘΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="15"/>
+    <display value="ΠΑΙΔΙΑΤΡΟΣ"/>
+    <definition value="ΠΑΙΔΙΑΤΡΟΣ"/>
+  </concept>
+  <concept>
+    <code value="16"/>
+    <display value="ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ"/>
+    <definition value="ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="17"/>
+    <display value="ΡΕΥΜΑΤΟΛΟΓΟΣ"/>
+    <definition value="ΡΕΥΜΑΤΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="18"/>
+    <display value="ΦΑΡΜΑΚΟΠΟΙΟΣ"/>
+    <definition value="ΦΑΡΜΑΚΟΠΟΙΟΣ"/>
+  </concept>
+  <concept>
+    <code value="19"/>
+    <display value="ΧΕΙΡΟΥΡΓΟΣ"/>
+    <definition value="ΧΕΙΡΟΥΡΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="20"/>
+    <display value="ΨΥΧΙΑΤΡΟΣ"/>
+    <definition value="ΨΥΧΙΑΤΡΟΣ"/>
+  </concept>
+  <concept>
+    <code value="21"/>
+    <display value="ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ"/>
+    <definition value="ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="22"/>
+    <display value="ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ"/>
+    <definition value="ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="23"/>
+    <display value="ΑΙΜΑΤΟΛΟΓΟΣ"/>
+    <definition value="ΑΙΜΑΤΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="24"/>
+    <display value="ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ"/>
+    <definition value="ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ"/>
+  </concept>
+  <concept>
+    <code value="25"/>
+    <display value="ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ"/>
+    <definition value="ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="26"/>
+    <display value="ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ"/>
+    <definition value="ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="27"/>
+    <display value="ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ"/>
+    <definition value="ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="28"/>
+    <display value="ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ"/>
+    <definition value="ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ"/>
+  </concept>
+  <concept>
+    <code value="29"/>
+    <display value="ΙΑΤΡΟΔΙΚΑΣΤΗΣ"/>
+    <definition value="ΙΑΤΡΟΔΙΚΑΣΤΗΣ"/>
+  </concept>
+  <concept>
+    <code value="30"/>
+    <display value="ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ"/>
+    <definition value="ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ"/>
+  </concept>
+  <concept>
+    <code value="31"/>
+    <display value="ΚΥΤΤΑΡΟΛΟΓΟΣ"/>
+    <definition value="ΚΥΤΤΑΡΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="32"/>
+    <display value="ΜΙΚΡΟΒΙΟΛΟΓΟΣ"/>
+    <definition value="ΜΙΚΡΟΒΙΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="33"/>
+    <display value="ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ"/>
+    <definition value="ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="34"/>
+    <display value="ΝΕΦΡΟΛΟΓΟΣ"/>
+    <definition value="ΝΕΦΡΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="35"/>
+    <display value="ΟΔΟΝΤΙΑΤΡΟΣ"/>
+    <definition value="ΟΔΟΝΤΙΑΤΡΟΣ"/>
+  </concept>
+  <concept>
+    <code value="36"/>
+    <display value="ΟΡΘΟΔΟΝΤΙΚΟΣ"/>
+    <definition value="ΟΡΘΟΔΟΝΤΙΚΟΣ"/>
+  </concept>
+  <concept>
+    <code value="37"/>
+    <display value="ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ"/>
+    <definition value="ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ"/>
+  </concept>
+  <concept>
+    <code value="38"/>
+    <display value="ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ"/>
+    <definition value="ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ"/>
+  </concept>
+  <concept>
+    <code value="39"/>
+    <display value="ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ"/>
+    <definition value="ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ"/>
+  </concept>
+  <concept>
+    <code value="40"/>
+    <display value="ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ"/>
+    <definition value="ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="41"/>
+    <display value="ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ"/>
+    <definition value="ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ"/>
+  </concept>
+  <concept>
+    <code value="42"/>
+    <display value="ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ"/>
+    <definition value="ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ"/>
+  </concept>
+  <concept>
+    <code value="43"/>
+    <display value="ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ"/>
+    <definition value="ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ"/>
+  </concept>
+  <concept>
+    <code value="44"/>
+    <display value="ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ"/>
+    <definition value="ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ"/>
+  </concept>
+  <concept>
+    <code value="45"/>
+    <display value="ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ"/>
+    <definition value="ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="46"/>
+    <display value="ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ"/>
+    <definition value="ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ"/>
+  </concept>
+  <concept>
+    <code value="47"/>
+    <display value="ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ"/>
+    <definition value="ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ"/>
+  </concept>
+  <concept>
+    <code value="48"/>
+    <display value="ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ"/>
+    <definition value="ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ"/>
+  </concept>
+  <concept>
+    <code value="49"/>
+    <display value="ΑΝΕΥ"/>
+    <definition value="ΑΝΕΥ"/>
+  </concept>
+  <concept>
+    <code value="50"/>
+    <display value="ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ"/>
+    <definition value="ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ"/>
+  </concept>
+  <concept>
+    <code value="51"/>
+    <display value="ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ"/>
+    <definition value="ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ"/>
+  </concept>
+</CodeSystem>

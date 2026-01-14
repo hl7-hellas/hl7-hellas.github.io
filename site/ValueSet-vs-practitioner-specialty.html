@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Practitioner specialty concepts&#39; values - GR FHIR Base and Core Implementation Guide v0.0.1-draft</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+    <link href="assets/css/hl7-hellas.css" rel="stylesheet"/>
+
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"10.19"}
+    h3,h4,h5,h6{--heading-prefix:"10.19"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+        <div id="project-nav">
+          <a id="project-logo" no-external="true" href="https://hl7-hellas.gr/">
+            <img height="50" alt="HL7 Hellas" src="assets/images/hl7-hellas-logo-darkBG-1-300x156.png"/> </a>
+        </div>
+        <div id="family-nav">
+          <a id="family-logo" no-external="true" href="http://hl7.org/fhir">
+            <img height="50" alt="FHIR website" src="assets/images/fhir-logo-www.png"/>
+          </a>
+        </div>
+        <div id="hl7-search">
+          <a id="hl7-search-lnk" no-external="true" href="searchform.html">
+            <img width="32" alt="Search FHIR" src="assets/images/search-icon.svg"/>
+          </a>
+        </div>
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">GR FHIR Base and Core Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.0.1-draft - draft
+
+
+
+  <img alt="Greece flag" src="assets/images/grc.svg" height="16" title="Greece"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R5/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="toc.html">Table of content</a>
+  </li>
+  <li>
+    <a href="background.html">Background</a>
+  </li>
+  <li>
+    <a href="use-cases.html">Use cases</a>
+  </li>
+  <li>
+    <a href="logical-models.html">Logical models</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Specification
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="artifacts.html">Artifacts</a>
+      </li>
+      <li>
+        <a href="capability-statements.html">Capability statements</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="downloads.html">Downloads</a>
+  </li>
+  <li>
+    <a href="support.html">Support</a>
+  </li>
+  <li>
+    <a href="glossary.html">Glossary</a>
+  </li>
+  <li>
+    <a href="changes.html">Change log</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>Practitioner specialty concepts' values</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">GR FHIR Base and Core Implementation Guide - Local Development build (v0.0.1-draft) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="ValueSet-vs-practitioner-specialty.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-vs-practitioner-specialty.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-vs-practitioner-specialty.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">ValueSet: Practitioner specialty concepts&#39; values
+
+  </h2>
+  <table class="colsd">
+
+    <tr>
+      <td colspan="4"><i>Official URL</i>: <span class="copy-text">https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty<button title="Click to copy URL" class="btn-copy" data-clipboard-text="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.0.1-draft<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ValueSet/vs-practitioner-specialty|0.0.1-draft"/></span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="3">
+        
+          <i>
+            
+            Standards status:
+          </i> <a href="http://hl7.org/fhir/R5/versions.html#std-process" title="Standard Status">Draft</a>
+          
+          
+        
+      </td>
+
+      <td>
+        <a href="http://hl7.org/fhir/versions.html#maturity">Maturity Level</a>: 0
+        
+      </td>
+
+
+
+      <td><i>Computable Name</i>: <span style="font-family: monospace;">Practitioner_Specialties</span></td>
+    </tr>
+
+
+
+
+    <tr>
+      <td colspan="5"><p><em>Copyright/Legal</em>: HL7 Hellas</p>
+</td>
+    </tr>
+
+  </table>
+
+<p>
+<p>Concepts' values defining practitioner's specialty</p>
+
+</p>
+
+
+  <p>
+    <b>References</b>
+  </p>
+  
+<ul>
+ <li><a href="StructureDefinition-greek-practitioner.html">Practitioner profile: Greek core requirements</a></li>
+ <li><a href="StructureDefinition-practitioner-base.html">Practitioner profile: Greek base recommendations</a></li>
+</ul>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <a name="definition"> </a>
+
+<!-- Content Logical Definition heading in the fragment -->
+  <h3>Logical Definition (CLD)</h3>
+<div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"></p><a name="vs-practitioner-specialty"> </a><a name="hcvs-practitioner-specialty"> </a>
+<ul><li>Include all codes defined in <a href="CodeSystem-cs-practitioner-specialty.html"><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.0.1-draft</span></li></ul></div>
+
+  <p>&#160;</p>
+  <a name="expansion"> </a>
+  <h3 id="expansion">Expansion</h3>
+
+  <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"/><p style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px">Expansion performed internally based on <a href="CodeSystem-cs-practitioner-specialty.html">codesystem Practitioner specialty concepts v0.0.1-draft (CodeSystem)</a><span class="copy-text-inline"><button data-clipboard-text="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty|0.0.1-draft" title="Click to Copy URL" class="btn-copy"> </button></span></p><p>This value set contains 50 concepts</p><table class="codes" data-fhir="generated"><tr><td><b>System</b></td><td style="white-space:nowrap"><b>Code</b></td><td><b>Display (en)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-1"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-1">1</a></td><td>ΑΛΛΕΡΓΙΟΛΟΓΟΣ</td><td>ΑΛΛΕΡΓΙΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;ΑΛΛΕΡΓΙΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;1&quot;&gt;&lt;display value=&quot;ΑΛΛΕΡΓΙΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-3"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-3">3</a></td><td>ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ</td><td>ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;3&quot;, &quot;display&quot;: &quot;ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;3&quot;&gt;&lt;display value=&quot;ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-4"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-4">4</a></td><td>ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ</td><td>ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;4&quot;, &quot;display&quot;: &quot;ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;4&quot;&gt;&lt;display value=&quot;ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-5"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-5">5</a></td><td>ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ</td><td>ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;5&quot;, &quot;display&quot;: &quot;ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;5&quot;&gt;&lt;display value=&quot;ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-6"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-6">6</a></td><td>ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ</td><td>ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;6&quot;, &quot;display&quot;: &quot;ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;6&quot;&gt;&lt;display value=&quot;ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-7"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-7">7</a></td><td>ΕΛΕΓΚΤΗΣ</td><td>ΕΛΕΓΚΤΗΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;7&quot;, &quot;display&quot;: &quot;ΕΛΕΓΚΤΗΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;7&quot;&gt;&lt;display value=&quot;ΕΛΕΓΚΤΗΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-8"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-8">8</a></td><td>ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ</td><td>ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;8&quot;, &quot;display&quot;: &quot;ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;8&quot;&gt;&lt;display value=&quot;ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-9"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-9">9</a></td><td>ΚΑΡΔΙΟΛΟΓΟΣ</td><td>ΚΑΡΔΙΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;9&quot;, &quot;display&quot;: &quot;ΚΑΡΔΙΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;9&quot;&gt;&lt;display value=&quot;ΚΑΡΔΙΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-10"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-10">10</a></td><td>ΝΕΥΡΟΛΟΓΟΣ</td><td>ΝΕΥΡΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;10&quot;, &quot;display&quot;: &quot;ΝΕΥΡΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;10&quot;&gt;&lt;display value=&quot;ΝΕΥΡΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-11"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-11">11</a></td><td>ΟΡΘΟΠΕΔΙΚΟΣ</td><td>ΟΡΘΟΠΕΔΙΚΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;11&quot;, &quot;display&quot;: &quot;ΟΡΘΟΠΕΔΙΚΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;11&quot;&gt;&lt;display value=&quot;ΟΡΘΟΠΕΔΙΚΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-12"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-12">12</a></td><td>ΟΥΡΟΛΟΓΟΣ</td><td>ΟΥΡΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;12&quot;, &quot;display&quot;: &quot;ΟΥΡΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;12&quot;&gt;&lt;display value=&quot;ΟΥΡΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-13"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-13">13</a></td><td>ΟΦΘΑΛΜΙΑΤΡΟΣ</td><td>ΟΦΘΑΛΜΙΑΤΡΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;13&quot;, &quot;display&quot;: &quot;ΟΦΘΑΛΜΙΑΤΡΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;13&quot;&gt;&lt;display value=&quot;ΟΦΘΑΛΜΙΑΤΡΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-14"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-14">14</a></td><td>ΠΑΘΟΛΟΓΟΣ</td><td>ΠΑΘΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;14&quot;, &quot;display&quot;: &quot;ΠΑΘΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;14&quot;&gt;&lt;display value=&quot;ΠΑΘΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-15"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-15">15</a></td><td>ΠΑΙΔΙΑΤΡΟΣ</td><td>ΠΑΙΔΙΑΤΡΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;15&quot;, &quot;display&quot;: &quot;ΠΑΙΔΙΑΤΡΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;15&quot;&gt;&lt;display value=&quot;ΠΑΙΔΙΑΤΡΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-16"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-16">16</a></td><td>ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ</td><td>ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;16&quot;, &quot;display&quot;: &quot;ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;16&quot;&gt;&lt;display value=&quot;ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-17"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-17">17</a></td><td>ΡΕΥΜΑΤΟΛΟΓΟΣ</td><td>ΡΕΥΜΑΤΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;17&quot;, &quot;display&quot;: &quot;ΡΕΥΜΑΤΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;17&quot;&gt;&lt;display value=&quot;ΡΕΥΜΑΤΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-18"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-18">18</a></td><td>ΦΑΡΜΑΚΟΠΟΙΟΣ</td><td>ΦΑΡΜΑΚΟΠΟΙΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;18&quot;, &quot;display&quot;: &quot;ΦΑΡΜΑΚΟΠΟΙΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;18&quot;&gt;&lt;display value=&quot;ΦΑΡΜΑΚΟΠΟΙΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-19"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-19">19</a></td><td>ΧΕΙΡΟΥΡΓΟΣ</td><td>ΧΕΙΡΟΥΡΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;19&quot;, &quot;display&quot;: &quot;ΧΕΙΡΟΥΡΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;19&quot;&gt;&lt;display value=&quot;ΧΕΙΡΟΥΡΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-20"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-20">20</a></td><td>ΨΥΧΙΑΤΡΟΣ</td><td>ΨΥΧΙΑΤΡΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;20&quot;, &quot;display&quot;: &quot;ΨΥΧΙΑΤΡΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;20&quot;&gt;&lt;display value=&quot;ΨΥΧΙΑΤΡΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-21"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-21">21</a></td><td>ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ</td><td>ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;21&quot;, &quot;display&quot;: &quot;ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;21&quot;&gt;&lt;display value=&quot;ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-22"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-22">22</a></td><td>ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ</td><td>ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;22&quot;, &quot;display&quot;: &quot;ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;22&quot;&gt;&lt;display value=&quot;ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-23"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-23">23</a></td><td>ΑΙΜΑΤΟΛΟΓΟΣ</td><td>ΑΙΜΑΤΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;23&quot;, &quot;display&quot;: &quot;ΑΙΜΑΤΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;23&quot;&gt;&lt;display value=&quot;ΑΙΜΑΤΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-24"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-24">24</a></td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ</td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;24&quot;, &quot;display&quot;: &quot;ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;24&quot;&gt;&lt;display value=&quot;ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-25"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-25">25</a></td><td>ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ</td><td>ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;25&quot;, &quot;display&quot;: &quot;ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;25&quot;&gt;&lt;display value=&quot;ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-26"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-26">26</a></td><td>ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ</td><td>ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;26&quot;, &quot;display&quot;: &quot;ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;26&quot;&gt;&lt;display value=&quot;ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-27"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-27">27</a></td><td>ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td>ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;27&quot;, &quot;display&quot;: &quot;ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;27&quot;&gt;&lt;display value=&quot;ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-28"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-28">28</a></td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ</td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;28&quot;, &quot;display&quot;: &quot;ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;28&quot;&gt;&lt;display value=&quot;ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-29"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-29">29</a></td><td>ΙΑΤΡΟΔΙΚΑΣΤΗΣ</td><td>ΙΑΤΡΟΔΙΚΑΣΤΗΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;29&quot;, &quot;display&quot;: &quot;ΙΑΤΡΟΔΙΚΑΣΤΗΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;29&quot;&gt;&lt;display value=&quot;ΙΑΤΡΟΔΙΚΑΣΤΗΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-30"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-30">30</a></td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ</td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;30&quot;, &quot;display&quot;: &quot;ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;30&quot;&gt;&lt;display value=&quot;ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-31"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-31">31</a></td><td>ΚΥΤΤΑΡΟΛΟΓΟΣ</td><td>ΚΥΤΤΑΡΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;31&quot;, &quot;display&quot;: &quot;ΚΥΤΤΑΡΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;31&quot;&gt;&lt;display value=&quot;ΚΥΤΤΑΡΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-32"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-32">32</a></td><td>ΜΙΚΡΟΒΙΟΛΟΓΟΣ</td><td>ΜΙΚΡΟΒΙΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;32&quot;, &quot;display&quot;: &quot;ΜΙΚΡΟΒΙΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;32&quot;&gt;&lt;display value=&quot;ΜΙΚΡΟΒΙΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-33"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-33">33</a></td><td>ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ</td><td>ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;33&quot;, &quot;display&quot;: &quot;ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;33&quot;&gt;&lt;display value=&quot;ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-34"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-34">34</a></td><td>ΝΕΦΡΟΛΟΓΟΣ</td><td>ΝΕΦΡΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;34&quot;, &quot;display&quot;: &quot;ΝΕΦΡΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;34&quot;&gt;&lt;display value=&quot;ΝΕΦΡΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-35"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-35">35</a></td><td>ΟΔΟΝΤΙΑΤΡΟΣ</td><td>ΟΔΟΝΤΙΑΤΡΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;35&quot;, &quot;display&quot;: &quot;ΟΔΟΝΤΙΑΤΡΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;35&quot;&gt;&lt;display value=&quot;ΟΔΟΝΤΙΑΤΡΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-36"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-36">36</a></td><td>ΟΡΘΟΔΟΝΤΙΚΟΣ</td><td>ΟΡΘΟΔΟΝΤΙΚΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;36&quot;, &quot;display&quot;: &quot;ΟΡΘΟΔΟΝΤΙΚΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;36&quot;&gt;&lt;display value=&quot;ΟΡΘΟΔΟΝΤΙΚΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-37"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-37">37</a></td><td>ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ</td><td>ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;37&quot;, &quot;display&quot;: &quot;ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;37&quot;&gt;&lt;display value=&quot;ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-38"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-38">38</a></td><td>ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ</td><td>ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;38&quot;, &quot;display&quot;: &quot;ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;38&quot;&gt;&lt;display value=&quot;ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-39"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-39">39</a></td><td>ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ</td><td>ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;39&quot;, &quot;display&quot;: &quot;ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;39&quot;&gt;&lt;display value=&quot;ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-40"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-40">40</a></td><td>ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td>ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;40&quot;, &quot;display&quot;: &quot;ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;40&quot;&gt;&lt;display value=&quot;ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-41"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-41">41</a></td><td>ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ</td><td>ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;41&quot;, &quot;display&quot;: &quot;ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;41&quot;&gt;&lt;display value=&quot;ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-42"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-42">42</a></td><td>ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ</td><td>ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;42&quot;, &quot;display&quot;: &quot;ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;42&quot;&gt;&lt;display value=&quot;ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-43"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-43">43</a></td><td>ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ</td><td>ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;43&quot;, &quot;display&quot;: &quot;ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;43&quot;&gt;&lt;display value=&quot;ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-44"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-44">44</a></td><td>ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ</td><td>ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;44&quot;, &quot;display&quot;: &quot;ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;44&quot;&gt;&lt;display value=&quot;ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-45"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-45">45</a></td><td>ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ</td><td>ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;45&quot;, &quot;display&quot;: &quot;ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;45&quot;&gt;&lt;display value=&quot;ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-46"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-46">46</a></td><td>ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ</td><td>ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;46&quot;, &quot;display&quot;: &quot;ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;46&quot;&gt;&lt;display value=&quot;ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-47"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-47">47</a></td><td>ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ</td><td>ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;47&quot;, &quot;display&quot;: &quot;ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;47&quot;&gt;&lt;display value=&quot;ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-48"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-48">48</a></td><td>ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ</td><td>ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;48&quot;, &quot;display&quot;: &quot;ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;48&quot;&gt;&lt;display value=&quot;ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-49"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-49">49</a></td><td>ΑΝΕΥ</td><td>ΑΝΕΥ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;49&quot;, &quot;display&quot;: &quot;ΑΝΕΥ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;49&quot;&gt;&lt;display value=&quot;ΑΝΕΥ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-50"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-50">50</a></td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ</td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;50&quot;, &quot;display&quot;: &quot;ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;50&quot;&gt;&lt;display value=&quot;ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr><tr><td><a name="x-https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty-51"> </a><code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code></td><td style="white-space:nowrap">  <a href="CodeSystem-cs-practitioner-specialty.html#cs-practitioner-specialty-51">51</a></td><td>ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ</td><td>ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ</td><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;, &quot;version&quot;: &quot;0.0.1-draft&quot;, &quot;code&quot;: &quot;51&quot;, &quot;display&quot;: &quot;ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ&quot;}" title="Click to Copy as Coding" class="btn-copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty&quot;&gt;&lt;version value=&quot;0.0.1-draft&quot;&gt;&lt;code value=&quot;51&quot;&gt;&lt;display value=&quot;ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ&quot;&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy"> </button></span></td></tr></table></div>
+
+  <hr/>
+  <p>
+    Explanation of the columns that may appear on this page:
+  </p>
+  <table class="grid">
+    <tr>
+      <td>Level</td>
+      <td>A few code lists that FHIR defines are hierarchical - each code is assigned a level.
+          In this scheme, some codes are under other codes, and imply that the code they are under also applies</td>
+    </tr>
+    <tr>
+      <td>System</td>
+      <td>The source of the definition of the code (when the value set draws in codes defined elsewhere)</td>
+    </tr>
+    <tr>
+      <td>Code</td>
+      <td>The code (used as the code in the resource instance)</td>
+    </tr>
+    <tr>
+      <td>Display</td>
+      <td>The display (used in the <i>display</i> element of a <a href="http://hl7.org/fhir/R5/datatypes.html#Coding">Coding</a>). If there is no display, implementers should not simply display the code, but map the concept into their application</td>
+    </tr>
+    <tr>
+      <td>Definition</td>
+      <td>An explanation of the meaning of the concept</td>
+    </tr>
+    <tr>
+      <td>Comments</td>
+      <td>Additional notes about how to use the code</td>
+    </tr>
+  </table>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://hl7-hellas.gr/">HL7 Hellas</a>.  Package hl7.fhir.gr.base-and-core-r5#0.0.1-draft based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R5/">FHIR 5.0.0</a>. Generated <span title="Wed, Jan 14, 2026 09:59+0200">2026-01-14</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

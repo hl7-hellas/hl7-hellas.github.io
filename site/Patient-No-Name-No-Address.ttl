@@ -1,0 +1,73 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/No-Name-No-Address> a fhir:Patient ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "No-Name-No-Address"] ; # 
+  fhir:meta [
+     fhir:profile ( [
+       fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient"^^xsd:anyURI ;
+       fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/greek-patient>
+     ] [
+       fhir:v "http://hl7.eu/fhir/base-r5/StructureDefinition/patient-eu-core"^^xsd:anyURI ;
+       fhir:l <http://hl7.eu/fhir/base-r5/StructureDefinition/patient-eu-core>
+     ] )
+  ] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h1>Temporarily Unknown, male</h1><table><tr><td>AMKA</td><td>60121599819</td></tr><tr><td>Born</td><td>1960-12-15</td></tr><tr><td>Address</td><td>Temporarily Unknown</td><td>Additional</td><td>/</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:identifier ( [
+     fhir:use [ fhir:v "official" ] ;
+     fhir:type [
+       fhir:coding ( [
+         fhir:system [
+           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
+           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
+         ] ;
+         fhir:code [ fhir:v "NIIP" ] ;
+         fhir:display [ fhir:v "National Insurance Payor Identifier (Payor)" ]
+       ] )
+     ] ;
+     fhir:system [
+       fhir:v "urn:oid:2.16.840.1.113883.2.25.3.4.1.1.2"^^xsd:anyURI ;
+       fhir:l <urn:oid:2.16.840.1.113883.2.25.3.4.1.1.2>
+     ] ;
+     fhir:value [ fhir:v "60121599819" ]
+  ] ) ; # 
+  fhir:name ( [
+     fhir:extension ( [
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/StructureDefinition/data-absent-reason"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/StructureDefinition/data-absent-reason>
+       ] ;
+       fhir:value [
+         a fhir:Code ;
+         fhir:v "temp-unknown"
+       ]
+     ] ) ;
+     fhir:text [ fhir:v "Name is unknown" ]
+  ] ) ; # 
+  fhir:gender [ fhir:v "male"] ; # 
+  fhir:birthDate [ fhir:v "1960-12-15"^^xsd:date] ; # 
+  fhir:address ( [
+     fhir:extension ( [
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/StructureDefinition/data-absent-reason"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/StructureDefinition/data-absent-reason>
+       ] ;
+       fhir:value [
+         a fhir:Code ;
+         fhir:v "temp-unknown"
+       ]
+     ] ) ;
+     fhir:text [ fhir:v "Address is unknown" ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

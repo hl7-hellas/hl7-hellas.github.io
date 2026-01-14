@@ -1,0 +1,298 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "cs-practitioner-specialty"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem cs-practitioner-specialty</b></p><a name=\"cs-practitioner-specialty\"> </a><a name=\"hccs-practitioner-specialty\"> </a><p>This case-insensitive code system <code>https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">1<a name=\"cs-practitioner-specialty-1\"> </a></td><td>ΑΛΛΕΡΓΙΟΛΟΓΟΣ</td><td>ΑΛΛΕΡΓΙΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">3<a name=\"cs-practitioner-specialty-3\"> </a></td><td>ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ</td><td>ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">4<a name=\"cs-practitioner-specialty-4\"> </a></td><td>ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ</td><td>ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ</td></tr><tr><td style=\"white-space:nowrap\">5<a name=\"cs-practitioner-specialty-5\"> </a></td><td>ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ</td><td>ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">6<a name=\"cs-practitioner-specialty-6\"> </a></td><td>ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ</td><td>ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">7<a name=\"cs-practitioner-specialty-7\"> </a></td><td>ΕΛΕΓΚΤΗΣ</td><td>ΕΛΕΓΚΤΗΣ</td></tr><tr><td style=\"white-space:nowrap\">8<a name=\"cs-practitioner-specialty-8\"> </a></td><td>ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ</td><td>ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ</td></tr><tr><td style=\"white-space:nowrap\">9<a name=\"cs-practitioner-specialty-9\"> </a></td><td>ΚΑΡΔΙΟΛΟΓΟΣ</td><td>ΚΑΡΔΙΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">10<a name=\"cs-practitioner-specialty-10\"> </a></td><td>ΝΕΥΡΟΛΟΓΟΣ</td><td>ΝΕΥΡΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">11<a name=\"cs-practitioner-specialty-11\"> </a></td><td>ΟΡΘΟΠΕΔΙΚΟΣ</td><td>ΟΡΘΟΠΕΔΙΚΟΣ</td></tr><tr><td style=\"white-space:nowrap\">12<a name=\"cs-practitioner-specialty-12\"> </a></td><td>ΟΥΡΟΛΟΓΟΣ</td><td>ΟΥΡΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">13<a name=\"cs-practitioner-specialty-13\"> </a></td><td>ΟΦΘΑΛΜΙΑΤΡΟΣ</td><td>ΟΦΘΑΛΜΙΑΤΡΟΣ</td></tr><tr><td style=\"white-space:nowrap\">14<a name=\"cs-practitioner-specialty-14\"> </a></td><td>ΠΑΘΟΛΟΓΟΣ</td><td>ΠΑΘΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">15<a name=\"cs-practitioner-specialty-15\"> </a></td><td>ΠΑΙΔΙΑΤΡΟΣ</td><td>ΠΑΙΔΙΑΤΡΟΣ</td></tr><tr><td style=\"white-space:nowrap\">16<a name=\"cs-practitioner-specialty-16\"> </a></td><td>ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ</td><td>ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">17<a name=\"cs-practitioner-specialty-17\"> </a></td><td>ΡΕΥΜΑΤΟΛΟΓΟΣ</td><td>ΡΕΥΜΑΤΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">18<a name=\"cs-practitioner-specialty-18\"> </a></td><td>ΦΑΡΜΑΚΟΠΟΙΟΣ</td><td>ΦΑΡΜΑΚΟΠΟΙΟΣ</td></tr><tr><td style=\"white-space:nowrap\">19<a name=\"cs-practitioner-specialty-19\"> </a></td><td>ΧΕΙΡΟΥΡΓΟΣ</td><td>ΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">20<a name=\"cs-practitioner-specialty-20\"> </a></td><td>ΨΥΧΙΑΤΡΟΣ</td><td>ΨΥΧΙΑΤΡΟΣ</td></tr><tr><td style=\"white-space:nowrap\">21<a name=\"cs-practitioner-specialty-21\"> </a></td><td>ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ</td><td>ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">22<a name=\"cs-practitioner-specialty-22\"> </a></td><td>ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ</td><td>ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">23<a name=\"cs-practitioner-specialty-23\"> </a></td><td>ΑΙΜΑΤΟΛΟΓΟΣ</td><td>ΑΙΜΑΤΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">24<a name=\"cs-practitioner-specialty-24\"> </a></td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ</td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ</td></tr><tr><td style=\"white-space:nowrap\">25<a name=\"cs-practitioner-specialty-25\"> </a></td><td>ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ</td><td>ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">26<a name=\"cs-practitioner-specialty-26\"> </a></td><td>ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ</td><td>ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">27<a name=\"cs-practitioner-specialty-27\"> </a></td><td>ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td>ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">28<a name=\"cs-practitioner-specialty-28\"> </a></td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ</td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ</td></tr><tr><td style=\"white-space:nowrap\">29<a name=\"cs-practitioner-specialty-29\"> </a></td><td>ΙΑΤΡΟΔΙΚΑΣΤΗΣ</td><td>ΙΑΤΡΟΔΙΚΑΣΤΗΣ</td></tr><tr><td style=\"white-space:nowrap\">30<a name=\"cs-practitioner-specialty-30\"> </a></td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ</td><td>ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ</td></tr><tr><td style=\"white-space:nowrap\">31<a name=\"cs-practitioner-specialty-31\"> </a></td><td>ΚΥΤΤΑΡΟΛΟΓΟΣ</td><td>ΚΥΤΤΑΡΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">32<a name=\"cs-practitioner-specialty-32\"> </a></td><td>ΜΙΚΡΟΒΙΟΛΟΓΟΣ</td><td>ΜΙΚΡΟΒΙΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">33<a name=\"cs-practitioner-specialty-33\"> </a></td><td>ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ</td><td>ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">34<a name=\"cs-practitioner-specialty-34\"> </a></td><td>ΝΕΦΡΟΛΟΓΟΣ</td><td>ΝΕΦΡΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">35<a name=\"cs-practitioner-specialty-35\"> </a></td><td>ΟΔΟΝΤΙΑΤΡΟΣ</td><td>ΟΔΟΝΤΙΑΤΡΟΣ</td></tr><tr><td style=\"white-space:nowrap\">36<a name=\"cs-practitioner-specialty-36\"> </a></td><td>ΟΡΘΟΔΟΝΤΙΚΟΣ</td><td>ΟΡΘΟΔΟΝΤΙΚΟΣ</td></tr><tr><td style=\"white-space:nowrap\">37<a name=\"cs-practitioner-specialty-37\"> </a></td><td>ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ</td><td>ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ</td></tr><tr><td style=\"white-space:nowrap\">38<a name=\"cs-practitioner-specialty-38\"> </a></td><td>ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ</td><td>ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ</td></tr><tr><td style=\"white-space:nowrap\">39<a name=\"cs-practitioner-specialty-39\"> </a></td><td>ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ</td><td>ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ</td></tr><tr><td style=\"white-space:nowrap\">40<a name=\"cs-practitioner-specialty-40\"> </a></td><td>ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td><td>ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">41<a name=\"cs-practitioner-specialty-41\"> </a></td><td>ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ</td><td>ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ</td></tr><tr><td style=\"white-space:nowrap\">42<a name=\"cs-practitioner-specialty-42\"> </a></td><td>ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ</td><td>ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ</td></tr><tr><td style=\"white-space:nowrap\">43<a name=\"cs-practitioner-specialty-43\"> </a></td><td>ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ</td><td>ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ</td></tr><tr><td style=\"white-space:nowrap\">44<a name=\"cs-practitioner-specialty-44\"> </a></td><td>ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ</td><td>ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ</td></tr><tr><td style=\"white-space:nowrap\">45<a name=\"cs-practitioner-specialty-45\"> </a></td><td>ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ</td><td>ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">46<a name=\"cs-practitioner-specialty-46\"> </a></td><td>ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ</td><td>ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ</td></tr><tr><td style=\"white-space:nowrap\">47<a name=\"cs-practitioner-specialty-47\"> </a></td><td>ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ</td><td>ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ</td></tr><tr><td style=\"white-space:nowrap\">48<a name=\"cs-practitioner-specialty-48\"> </a></td><td>ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ</td><td>ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ</td></tr><tr><td style=\"white-space:nowrap\">49<a name=\"cs-practitioner-specialty-49\"> </a></td><td>ΑΝΕΥ</td><td>ΑΝΕΥ</td></tr><tr><td style=\"white-space:nowrap\">50<a name=\"cs-practitioner-specialty-50\"> </a></td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ</td><td>ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ</td></tr><tr><td style=\"white-space:nowrap\">51<a name=\"cs-practitioner-specialty-51\"> </a></td><td>ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ</td><td>ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:extension ( [
+     fhir:url [
+       fhir:v "http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm"^^xsd:anyURI ;
+       fhir:l <http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm>
+     ] ;
+     fhir:value [
+       a fhir:Integer ;
+       fhir:v 0 ;
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom>
+         ] ;
+         fhir:value [
+           a fhir:Canonical ;
+           fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"^^xsd:anyURI ;
+           fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5>
+         ]
+       ] )
+     ]
+  ] [
+     fhir:url [
+       fhir:v "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status"^^xsd:anyURI ;
+       fhir:l <http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status>
+     ] ;
+     fhir:value [
+       a fhir:Code ;
+       fhir:v "draft" ;
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom>
+         ] ;
+         fhir:value [
+           a fhir:Canonical ;
+           fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5"^^xsd:anyURI ;
+           fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/ImplementationGuide/hl7.fhir.gr.base-and-core-r5>
+         ]
+       ] )
+     ]
+  ] ) ; # 
+  fhir:url [
+     fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"^^xsd:anyURI ;
+     fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty>
+  ] ; # 
+  fhir:version [ fhir:v "0.0.1-draft"] ; # 
+  fhir:name [ fhir:v "Practitioner_Specialty"] ; # 
+  fhir:title [ fhir:v "Practitioner specialty concepts"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v false] ; # 
+  fhir:date [ fhir:v "2026-01-14T09:59:01+02:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "HL7 Hellas"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "HL7 Hellas" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://hl7-hellas.gr/" ]
+     ] )
+  ] [
+     fhir:name [ fhir:v "HL7 Hellas" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://hl7-hellas.gr/" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "Concepts defining practitioner's specialty"] ; # 
+  fhir:jurisdiction ( [
+     fhir:coding ( [
+       fhir:system [
+         fhir:v "urn:iso:std:iso:3166"^^xsd:anyURI ;
+         fhir:l <urn:iso:std:iso:3166>
+       ] ;
+       fhir:code [ fhir:v "GR" ]
+     ] )
+  ] ) ; # 
+  fhir:copyright [ fhir:v "HL7 Hellas"] ; # 
+  fhir:caseSensitive [ fhir:v false] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "50"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "1" ] ;
+     fhir:display [ fhir:v "ΑΛΛΕΡΓΙΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΑΛΛΕΡΓΙΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "3" ] ;
+     fhir:display [ fhir:v "ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΓΑΣΤΡΕΝΤΕΡΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "4" ] ;
+     fhir:display [ fhir:v "ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ" ] ;
+     fhir:definition [ fhir:v "ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ" ]
+  ] [
+     fhir:code [ fhir:v "5" ] ;
+     fhir:display [ fhir:v "ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΜΑΙΕΥΤΗΡΑΣ-ΓΥΝΑΙΚΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "6" ] ;
+     fhir:display [ fhir:v "ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΔΕΡΜΑΤΟΛΟΓΟΣ-ΑΦΡΟΔΙΣΙΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "7" ] ;
+     fhir:display [ fhir:v "ΕΛΕΓΚΤΗΣ" ] ;
+     fhir:definition [ fhir:v "ΕΛΕΓΚΤΗΣ" ]
+  ] [
+     fhir:code [ fhir:v "8" ] ;
+     fhir:display [ fhir:v "ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ" ] ;
+     fhir:definition [ fhir:v "ΕΝΔΟΚΡΙΝΟΛΟΓΙΑ - ΔΙΑΒΗΤΗΣ - ΜΕΤΑΒΟΛΙΣΜΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "9" ] ;
+     fhir:display [ fhir:v "ΚΑΡΔΙΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΚΑΡΔΙΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "10" ] ;
+     fhir:display [ fhir:v "ΝΕΥΡΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΝΕΥΡΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "11" ] ;
+     fhir:display [ fhir:v "ΟΡΘΟΠΕΔΙΚΟΣ" ] ;
+     fhir:definition [ fhir:v "ΟΡΘΟΠΕΔΙΚΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "12" ] ;
+     fhir:display [ fhir:v "ΟΥΡΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΟΥΡΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "13" ] ;
+     fhir:display [ fhir:v "ΟΦΘΑΛΜΙΑΤΡΟΣ" ] ;
+     fhir:definition [ fhir:v "ΟΦΘΑΛΜΙΑΤΡΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "14" ] ;
+     fhir:display [ fhir:v "ΠΑΘΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΑΘΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "15" ] ;
+     fhir:display [ fhir:v "ΠΑΙΔΙΑΤΡΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΑΙΔΙΑΤΡΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "16" ] ;
+     fhir:display [ fhir:v "ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΝΕΥΜΟΝΟΛΟΓΟΣ-ΦΥΜΑΤΙΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "17" ] ;
+     fhir:display [ fhir:v "ΡΕΥΜΑΤΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΡΕΥΜΑΤΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "18" ] ;
+     fhir:display [ fhir:v "ΦΑΡΜΑΚΟΠΟΙΟΣ" ] ;
+     fhir:definition [ fhir:v "ΦΑΡΜΑΚΟΠΟΙΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "19" ] ;
+     fhir:display [ fhir:v "ΧΕΙΡΟΥΡΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΧΕΙΡΟΥΡΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "20" ] ;
+     fhir:display [ fhir:v "ΨΥΧΙΑΤΡΟΣ" ] ;
+     fhir:definition [ fhir:v "ΨΥΧΙΑΤΡΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "21" ] ;
+     fhir:display [ fhir:v "ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΩΤΟΡΙΝΟΛΑΡΥΓΓΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "22" ] ;
+     fhir:display [ fhir:v "ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΑΓΓΕΙΟΧΕΙΡΟΥΡΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "23" ] ;
+     fhir:display [ fhir:v "ΑΙΜΑΤΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΑΙΜΑΤΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "24" ] ;
+     fhir:display [ fhir:v "ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ" ] ;
+     fhir:definition [ fhir:v "ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ" ]
+  ] [
+     fhir:code [ fhir:v "25" ] ;
+     fhir:display [ fhir:v "ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΑΚΤΙΝΟΘΕΡΑΠΕΥΤΗΣ-ΟΓΚΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "26" ] ;
+     fhir:display [ fhir:v "ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΑΝΑΙΣΘΗΣΙΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "27" ] ;
+     fhir:display [ fhir:v "ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΓΝΑΘΟΠΡΟΣΩΠΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "28" ] ;
+     fhir:display [ fhir:v "ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ" ] ;
+     fhir:definition [ fhir:v "ΙΑΤΡΙΚΗ ΤΗΣ ΕΡΓΑΣΙΑΣ" ]
+  ] [
+     fhir:code [ fhir:v "29" ] ;
+     fhir:display [ fhir:v "ΙΑΤΡΟΔΙΚΑΣΤΗΣ" ] ;
+     fhir:definition [ fhir:v "ΙΑΤΡΟΔΙΚΑΣΤΗΣ" ]
+  ] [
+     fhir:code [ fhir:v "30" ] ;
+     fhir:display [ fhir:v "ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ" ] ;
+     fhir:definition [ fhir:v "ΙΑΤΡΙΚΗ ΤΗΣ ΔΗΜΟΣΙΑΣ ΥΓΕΙΑΣ" ]
+  ] [
+     fhir:code [ fhir:v "31" ] ;
+     fhir:display [ fhir:v "ΚΥΤΤΑΡΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΚΥΤΤΑΡΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "32" ] ;
+     fhir:display [ fhir:v "ΜΙΚΡΟΒΙΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΜΙΚΡΟΒΙΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "33" ] ;
+     fhir:display [ fhir:v "ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΝΕΥΡΟΧΕΙΡΟΥΡΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "34" ] ;
+     fhir:display [ fhir:v "ΝΕΦΡΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΝΕΦΡΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "35" ] ;
+     fhir:display [ fhir:v "ΟΔΟΝΤΙΑΤΡΟΣ" ] ;
+     fhir:definition [ fhir:v "ΟΔΟΝΤΙΑΤΡΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "36" ] ;
+     fhir:display [ fhir:v "ΟΡΘΟΔΟΝΤΙΚΟΣ" ] ;
+     fhir:definition [ fhir:v "ΟΡΘΟΔΟΝΤΙΚΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "37" ] ;
+     fhir:display [ fhir:v "ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΑΘΟΛΟΓΟΑΝΑΤΟΜΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "38" ] ;
+     fhir:display [ fhir:v "ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ" ] ;
+     fhir:definition [ fhir:v "ΧΕΙΡΟΥΡΓΟΣ ΠΑΙΔΩΝ" ]
+  ] [
+     fhir:code [ fhir:v "39" ] ;
+     fhir:display [ fhir:v "ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΑΙΔΟΨΥΧΙΑΤΡΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "40" ] ;
+     fhir:display [ fhir:v "ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΛΑΣΤΙΚΟΣ ΧΕΙΡΟΥΡΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "41" ] ;
+     fhir:display [ fhir:v "ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ" ] ;
+     fhir:definition [ fhir:v "ΦΥΣΙΚΗ ΙΑΤΡΙΚΗ-ΑΠΟΚΑΤΑΣΤΑΣΗΣ" ]
+  ] [
+     fhir:code [ fhir:v "42" ] ;
+     fhir:display [ fhir:v "ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ" ] ;
+     fhir:definition [ fhir:v "ΧΕΙΡΟΥΡΓΟΣ ΘΩΡΑΚΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "43" ] ;
+     fhir:display [ fhir:v "ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ" ] ;
+     fhir:definition [ fhir:v "ΠΙΣΤΟΠΟΙΗΤΙΚΟ ΓΕΝΙΚΗΣ ΙΑΤΡΙΚΗΣ" ]
+  ] [
+     fhir:code [ fhir:v "44" ] ;
+     fhir:display [ fhir:v "ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ" ] ;
+     fhir:definition [ fhir:v "ΝΕΥΡΟΛΟΓΟΣ-ΨΥΧΙΑΤΡΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "45" ] ;
+     fhir:display [ fhir:v "ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΑΘΟΛΟΓΟΣ-ΟΓΚΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "46" ] ;
+     fhir:display [ fhir:v "ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ" ] ;
+     fhir:definition [ fhir:v "ΙΑΤΡΙΚΗ ΒΙΟΠΑΘΟΛΟΓΙΑ" ]
+  ] [
+     fhir:code [ fhir:v "47" ] ;
+     fhir:display [ fhir:v "ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ" ] ;
+     fhir:definition [ fhir:v "ΚΛΙΝΙΚΗ ΧΗΜΕΙΑ" ]
+  ] [
+     fhir:code [ fhir:v "48" ] ;
+     fhir:display [ fhir:v "ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ" ] ;
+     fhir:definition [ fhir:v "ΠΥΡΗΝΙΚΟΣ ΙΑΤΡΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "49" ] ;
+     fhir:display [ fhir:v "ΑΝΕΥ" ] ;
+     fhir:definition [ fhir:v "ΑΝΕΥ" ]
+  ] [
+     fhir:code [ fhir:v "50" ] ;
+     fhir:display [ fhir:v "ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ" ] ;
+     fhir:definition [ fhir:v "ΑΚΤΙΝΟΔΙΑΓΝΩΣΤΗΣ - ΕΠΕΜΒΑΤΙΚΟΣ ΑΚΤΙΝΟΛΟΓΟΣ" ]
+  ] [
+     fhir:code [ fhir:v "51" ] ;
+     fhir:display [ fhir:v "ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ" ] ;
+     fhir:definition [ fhir:v "ΙΑΤΡΙΚΗ ΓΕΝΕΤΙΚΗ" ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Practitioner xmlns="http://hl7.org/fhir">
+  <id value="With-MedLic"/>
+  <meta>
+    <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/practitioner-base"/>
+    <profile value="http://hl7.eu/fhir/base-r5/StructureDefinition/practitioner-eu"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><h1>Ιωάννης Παπαγεωργίου, male</h1><table><tr><td>Medical license</td><td>dr-123-4567</td></tr><tr><td>Specialities</td><td><ul><li>ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ</li><li>ΠΑΘΟΛΟΓΟΣ</li></ul></td></tr><tr><td>Address</td><td>Αλ. Συμεωνίδη 2, Θεσσαλονίκη 546 39</td></tr><tr><td>Contact</td><td><ul><li>ioannis.papageorgiou@mail.com</li><li>2313301848</li></ul></td></tr></table></div>
+  </text>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="MD"/>
+        <display value="Medical License number"/>
+      </coding>
+    </type>
+    <system value="urn:oid:2.16.840.1.113883.2.25.3.4.1.1.3"/>
+    <value value="dr-123-4567"/>
+  </identifier>
+  <name>
+    <text value="Ιωάννης Παπαγεωργίου"/>
+    <family value="Παπαγεωργίου"/>
+    <given value="Ιωάννης"/>
+  </name>
+  <telecom>
+    <system value="email"/>
+    <value value="ioannis.papageorgiou@mail.com"/>
+    <use value="work"/>
+  </telecom>
+  <telecom>
+    <system value="phone"/>
+    <value value="2313301848"/>
+    <use value="work"/>
+  </telecom>
+  <gender value="male"/>
+  <address>
+    <text value="Αλ. Συμεωνίδη 2, Θεσσαλονίκη 546 39"/>
+  </address>
+  <qualification>
+    <code>
+      <coding>
+        <system value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"/>
+        <code value="4"/>
+        <display value="ΓΕΝΙΚΗ/ΟΙΚΟΓΕΝΕΙΑΚΗ ΙΑΤΡΙΚΗ"/>
+      </coding>
+    </code>
+  </qualification>
+  <qualification>
+    <code>
+      <coding>
+        <system value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/CodeSystem/cs-practitioner-specialty"/>
+        <code value="14"/>
+        <display value="ΠΑΘΟΛΟΓΟΣ"/>
+      </coding>
+    </code>
+  </qualification>
+</Practitioner>

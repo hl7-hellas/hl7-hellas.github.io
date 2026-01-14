@@ -1,0 +1,113 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/Patient/With-Amka> a fhir:Patient ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "With-Amka"] ; # 
+  fhir:meta [
+     fhir:profile ( [
+       fhir:v "https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base"^^xsd:anyURI ;
+       fhir:l <https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base>
+     ] [
+       fhir:v "http://hl7.eu/fhir/base-r5/StructureDefinition/patient-eu"^^xsd:anyURI ;
+       fhir:l <http://hl7.eu/fhir/base-r5/StructureDefinition/patient-eu>
+     ] )
+  ] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><h1>Γεώργιος (Ὀρφεύς) Παπαδόπουλος, male</h1><table><tr><td>AMKA</td><td>60121599819</td></tr><tr><td>Born</td><td>1960-12-15 @ 16:45 in Αθήνα, 105 51</td></tr><tr><td>Address</td><td>Αλ. Συμεωνίδη 2, Θεσσαλονίκη 546 39</td></tr><tr><td>Additional</td><td>1st born out of 2 multiple births</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:extension ( [
+     fhir:url [
+       fhir:v "http://hl7.org/fhir/StructureDefinition/patient-birthPlace"^^xsd:anyURI ;
+       fhir:l <http://hl7.org/fhir/StructureDefinition/patient-birthPlace>
+     ] ;
+     fhir:value [
+       a fhir:Address ;
+       fhir:city [ fhir:v "Αθήνα" ] ;
+       fhir:postalCode [ fhir:v "105 51" ]
+     ]
+  ] ) ; # 
+  fhir:identifier ( [
+     fhir:use [ fhir:v "official" ] ;
+     fhir:type [
+       fhir:coding ( [
+         fhir:system [
+           fhir:v "http://terminology.hl7.org/CodeSystem/v2-0203"^^xsd:anyURI ;
+           fhir:l <http://terminology.hl7.org/CodeSystem/v2-0203>
+         ] ;
+         fhir:code [ fhir:v "NIIP" ] ;
+         fhir:display [ fhir:v "National Insurance Payor Identifier (Payor)" ]
+       ] )
+     ] ;
+     fhir:system [
+       fhir:v "urn:oid:2.16.840.1.113883.2.25.3.4.1.1.2"^^xsd:anyURI ;
+       fhir:l <urn:oid:2.16.840.1.113883.2.25.3.4.1.1.2>
+     ] ;
+     fhir:value [ fhir:v "60121599819" ]
+  ] ) ; # 
+  fhir:name ( [
+     fhir:text [ fhir:v "Γεώργιος (Ὀρφεύς) Παπαδόπουλος" ] ;
+     fhir:family [
+       fhir:v "Παπαδόπουλος" ;
+       fhir:extension ( [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/StructureDefinition/humanname-fathers-family"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/StructureDefinition/humanname-fathers-family>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Ὀρφεύς"
+         ]
+       ] [
+         fhir:url [
+           fhir:v "http://hl7.org/fhir/StructureDefinition/humanname-mothers-family"^^xsd:anyURI ;
+           fhir:l <http://hl7.org/fhir/StructureDefinition/humanname-mothers-family>
+         ] ;
+         fhir:value [
+           a fhir:String ;
+           fhir:v "Εὐρυδίκη"
+         ]
+       ] )
+     ] ;
+     fhir:given ( [ fhir:v "Γεώργιος" ] )
+  ] ) ; # 
+  fhir:gender [ fhir:v "male"] ; # 
+  fhir:birthDate [
+     fhir:v "1960-12-15"^^xsd:date ;
+     fhir:extension ( [
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/StructureDefinition/patient-birthTime"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/StructureDefinition/patient-birthTime>
+       ] ;
+       fhir:value [
+         a fhir:DateTime ;
+         fhir:v "1960-12-15T16:45:00+02:00"^^xsd:dateTime
+       ]
+     ] )
+  ] ; # 
+  fhir:address ( [
+     fhir:text [ fhir:v "Αλ. Συμεωνίδη 2, Θεσσαλονίκη 546 39" ]
+  ] ) ; # 
+  fhir:multipleBirth [
+     a fhir:Integer ;
+     fhir:v 1 ;
+     fhir:extension ( [
+       fhir:url [
+         fhir:v "http://hl7.org/fhir/StructureDefinition/patient-multipleBirthTotal"^^xsd:anyURI ;
+         fhir:l <http://hl7.org/fhir/StructureDefinition/patient-multipleBirthTotal>
+       ] ;
+       fhir:value [
+         a fhir:PositiveInt ;
+         fhir:v "2"^^xsd:positiveInteger
+       ]
+     ] )
+  ] . # 
+
+# -------------------------------------------------------------------------------------
+

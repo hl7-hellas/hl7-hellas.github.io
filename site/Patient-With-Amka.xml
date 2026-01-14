@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="With-Amka"/>
+  <meta>
+    <profile value="https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/patient-base"/>
+    <profile value="http://hl7.eu/fhir/base-r5/StructureDefinition/patient-eu"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><h1>Γεώργιος (Ὀρφεύς) Παπαδόπουλος, male</h1><table><tr><td>AMKA</td><td>60121599819</td></tr><tr><td>Born</td><td>1960-12-15 @ 16:45 in Αθήνα, 105 51</td></tr><tr><td>Address</td><td>Αλ. Συμεωνίδη 2, Θεσσαλονίκη 546 39</td></tr><tr><td>Additional</td><td>1st born out of 2 multiple births</td></tr></table></div>
+  </text>
+  <extension url="http://hl7.org/fhir/StructureDefinition/patient-birthPlace">
+    <valueAddress>
+      <city value="Αθήνα"/>
+      <postalCode value="105 51"/>
+    </valueAddress>
+  </extension>
+  <identifier>
+    <use value="official"/>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="NIIP"/>
+        <display value="National Insurance Payor Identifier (Payor)"/>
+      </coding>
+    </type>
+    <system value="urn:oid:2.16.840.1.113883.2.25.3.4.1.1.2"/>
+    <value value="60121599819"/>
+  </identifier>
+  <name>
+    <text value="Γεώργιος (Ὀρφεύς) Παπαδόπουλος"/>
+    <family value="Παπαδόπουλος">
+      <extension url="http://hl7.org/fhir/StructureDefinition/humanname-fathers-family">
+        <valueString value="Ὀρφεύς"/>
+      </extension>
+      <extension url="http://hl7.org/fhir/StructureDefinition/humanname-mothers-family">
+        <valueString value="Εὐρυδίκη"/>
+      </extension>
+    </family>
+    <given value="Γεώργιος"/>
+  </name>
+  <gender value="male"/>
+  <birthDate value="1960-12-15">
+    <extension url="http://hl7.org/fhir/StructureDefinition/patient-birthTime">
+      <valueDateTime value="1960-12-15T16:45:00+02:00"/>
+    </extension>
+  </birthDate>
+  <address>
+    <text value="Αλ. Συμεωνίδη 2, Θεσσαλονίκη 546 39"/>
+  </address>
+  <multipleBirthInteger value="1">
+    <extension url="http://hl7.org/fhir/StructureDefinition/patient-multipleBirthTotal">
+      <valuePositiveInt value="2"/>
+    </extension>
+  </multipleBirthInteger>
+</Patient>

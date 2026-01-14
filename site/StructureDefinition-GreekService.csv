@@ -1,0 +1,17 @@
+"Id","Path","Slice Name","Alias(s)","Label","Min","Max","Must Support?","Is Modifier?","Is Summary?","Type(s)","Short","Definition","Comments","Requirements","Default Value","Meaning When Missing","Fixed Value","Pattern","Example","Minimum Value","Maximum Value","Maximum Length","Binding Strength","Binding Description","Binding Value Set","Code","Slicing Discriminator","Slicing Description","Slicing Ordered","Slicing Rules","Base Path","Base Min","Base Max","Condition(s)","Constraint(s)","Mapping: RIM Mapping"
+"GreekService","GreekService","","","",0,*,"","","","null {[]} {[]}
+","Greek service record logical model","FHIR logical model of Greek service record derived from the [Logical model](./logical-models.html#service)","","","","","","","","","",,,,,"",,,,"Base",0,*,"","","n/a"
+"GreekService.identifier","GreekService.identifier","","","",1,1,"","","","https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekIdentifier {[]} {[]}
+","An identifier of the service that is unique within assigning authority","An identifier of the service that is unique within assigning authority","","","","","","","","","",,,,,"",,,,"GreekService.identifier",1,1,"",""
+"GreekService.name","GreekService.name","","","",1,1,"","","","string {[]} {[]}
+","Service's name","Service's name","","","","","","","","","",,,,,"",,,,"GreekService.name",1,1,"",""
+"GreekService.type","GreekService.type","","","",1,1,"","","","code {[]} {[]}
+","Service's type","Service's type","","","","","","","","","",,"example","MAGNETIC ANGIOGRAPHY | RADIOISOTOPIC CYSTOGRAM | BIOPSIES NEPHROSTOMIES | CT SCAN","","",,,,"GreekService.type",1,1,"",""
+"GreekService.category","GreekService.category","","","",0,1,"","","","code {[]} {[]}
+","High-level service's category","High-level service's category","","","","","","","","","",,"example","DIAGNOSTIC PROCEDURES | IMAGING DIAGNOSTIC METHODS | SURGICAL PROCEDURES | NON-SURGICAL THERAPEUTIC PROCEDURES | OTHER PROCEDURES","","",,,,"GreekService.category",0,1,"",""
+"GreekService.address","GreekService.address","","","",0,1,"","","","https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekAddress {[]} {[]}
+","Service's address for contact purposes","Service's address for contact purposes","","","","","","","","","",,,,,"",,,,"GreekService.address",0,1,"",""
+"GreekService.contacts","GreekService.contacts","","","",0,*,"","","","https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekContact {[]} {[]}
+","Service's communication contact points such are phone number or an email address","Service's communication contact points such are phone number or an email address","","","","","","","","","",,,,,"",,,,"GreekService.contacts",0,*,"",""
+"GreekService.provider","GreekService.provider","","","",1,1,"","","","https://hl7-hellas.gr/fhir/hl7-fhir-gr-base-and-core-r5/StructureDefinition/GreekProvider {[]} {[]}
+","Provider's parent organization","Provider's parent organization","","","","","","","","","",,,,,"",,,,"GreekService.provider",1,1,"",""
