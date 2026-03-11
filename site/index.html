@@ -246,8 +246,141 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
 
+<h3 id="hl7-hellas-fhir-core-implementation-guide">HL7 Hellas FHIR Core Implementation Guide</h3>
+
+<p>Welcome to the <strong>HL7 Hellas FHIR Core Implementation Guide (IG)</strong>.</p>
+
+<p>This site hosts the <strong>national foundational specifications for the use of HL7 FHIR in Greece</strong>, developed collaboratively by the <strong>HL7 Hellas FHIR Core Workgroup</strong>.</p>
+
+<p>The guide aims to provide a <strong>common baseline for interoperability across Greek digital health systems</strong>, supporting healthcare providers, vendors, public organizations, and researchers implementing FHIR-based solutions.</p>
+
+<p>The HL7 Hellas FHIR Core IG defines a set of <strong>base profiles, constraints, terminology bindings, and implementation guidance</strong> for commonly used healthcare concepts within the Greek healthcare ecosystem. These artifacts serve as a reusable foundation for:</p>
+
+<ul>
+  <li>National digital health platforms</li>
+  <li>Electronic Health Record (EHR) systems</li>
+  <li>Healthcare registries</li>
+  <li>Research infrastructures</li>
+  <li>Public health systems</li>
+  <li>Cross-border healthcare services</li>
+</ul>
+
+<p>The guide follows a <strong>layered interoperability approach</strong> aligned with the European HL7 ecosystem:</p>
+
+<ul>
+  <li><strong>HL7 International FHIR standard</strong></li>
+  <li><strong>HL7 Europe Base and Core profiles</strong></li>
+  <li><strong>European Health Data Space (EHDS) and EEHRxF specifications</strong></li>
+  <li><strong>HL7 Hellas national profiles and implementation guidance</strong></li>
+</ul>
+
+<p>This layered approach ensures that national implementations remain <strong>consistent with European interoperability frameworks</strong> while addressing <strong>specific requirements of the Greek healthcare system</strong>.</p>
+
+<h3 id="scope-of-the-guide">Scope of the Guide</h3>
+
+<p>The HL7 Hellas FHIR Core IG focuses on defining <strong>core interoperability assets for Greece</strong>, including:</p>
+
+<ul>
+  <li>Base healthcare resources and profiles (e.g., Patient, Practitioner, Organization)</li>
+  <li>Terminology bindings and national code systems</li>
+  <li>Extensions required for the Greek healthcare environment</li>
+  <li>Implementation guidance for system integration</li>
+  <li>Example data and reference implementations</li>
+</ul>
+
+<p>These assets are intended to serve as the <strong>foundation layer upon which domain-specific implementation guides can be built</strong>, such as:</p>
+
+<ul>
+  <li>ePrescription</li>
+  <li>Patient Summary</li>
+  <li>Laboratory Results</li>
+  <li>Public Health Registries</li>
+  <li>Clinical Research systems</li>
+</ul>
+
+<h3 id="continuous-build">Continuous Build</h3>
+
+<p>This site represents the <strong>continuous build of the HL7 Hellas FHIR Core Implementation Guide</strong>.</p>
+
+<p>Content is developed collaboratively by the HL7 Hellas community and may evolve as specifications mature. Stable versions of the guide will be published following the <strong>HL7 Hellas governance and review process</strong>.</p>
+
 <h3 id="overview">Overview</h3>
 
+<p>The <strong>HL7 Hellas FHIR Core Implementation Guide</strong> provides a national framework for the <strong>consistent and interoperable use of HL7 FHIR within Greece</strong>.</p>
+
+<p>FHIR (Fast Healthcare Interoperability Resources) is an international standard developed by HL7 for the <strong>exchange of electronic healthcare information</strong>. However, the FHIR standard intentionally provides flexibility, allowing countries and projects to adapt it to their specific requirements. In practice, interoperability is achieved through <strong>Implementation Guides (IGs)</strong> that define how FHIR resources should be used in a particular context.</p>
+
+<p>The HL7 Hellas FHIR Core IG establishes this context for the Greek healthcare ecosystem.</p>
+
+<h4 id="objectives">Objectives</h4>
+
+<p>The main objectives of this guide are:</p>
+
+<p><strong>1. Enable national interoperability</strong></p>
+<p>Provide common profiles and constraints for healthcare data exchange across systems in Greece.</p>
+
+<p><strong>2. Align Greece with European digital health initiatives</strong></p>
+<p>Ensure compatibility with:</p>
+<ul>
+  <li>HL7 Europe specifications</li>
+  <li>European Health Data Space (EHDS)</li>
+  <li>European Electronic Health Record Exchange Format (EEHRxF)</li>
+</ul>
+
+<p><strong>3. Promote reuse and consistency</strong></p>
+<p>Provide reusable interoperability assets that can be adopted across projects and organizations.</p>
+
+<p><strong>4. Support public and private healthcare systems</strong></p>
+<p>Enable vendors, public agencies, and research infrastructures to implement interoperable digital health systems.</p>
+
+<h4 id="architecture-approach">Architecture Approach</h4>
+
+<p>The HL7 Hellas FHIR Core framework follows a <strong>layered interoperability model</strong>:</p>
+
+<pre><code>International Layer
+  HL7 FHIR Standard
+
+European Layer
+  HL7 Europe Base &amp; Core Profiles
+  EHDS / EEHRxF specifications
+
+National Layer
+  HL7 Hellas FHIR Core profiles and extensions
+
+Domain Layer
+  Project-specific Implementation Guides
+  (ePrescription, Registries, Clinical Research etc.)
+</code></pre>
+
+<p>This structure ensures that national implementations remain <strong>aligned with international and European interoperability frameworks</strong> while supporting local requirements.</p>
+
+<h4 id="intended-audience">Intended Audience</h4>
+
+<p>This guide is intended for:</p>
+
+<ul>
+  <li>Healthcare IT vendors</li>
+  <li>System architects and developers</li>
+  <li>National health authorities</li>
+  <li>Healthcare providers</li>
+  <li>Research infrastructures</li>
+  <li>Digital health projects</li>
+  <li>Standards and interoperability experts</li>
+</ul>
+
+<h4 id="relationship-with-other-specifications">Relationship with Other Specifications</h4>
+
+<p>The HL7 Hellas FHIR Core IG complements and aligns with several international and European initiatives, including:</p>
+
+<ul>
+  <li>HL7 FHIR standard</li>
+  <li>HL7 Europe Base and Core IG</li>
+  <li>International Patient Summary (IPS)</li>
+  <li>European Health Data Space (EHDS)</li>
+  <li>European Electronic Health Record Exchange Format (EEHRxF)</li>
+</ul>
+
+<p>These initiatives aim to ensure <strong>secure and interoperable health data exchange across Europe</strong>, enabling cross-border healthcare and supporting research and innovation.</p>
 
 
 
